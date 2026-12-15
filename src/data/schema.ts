@@ -15,7 +15,7 @@ export const orgSchema = {
   },
   image: `${SITE.url}/images/FistikliBaklavaMainpage.webp`,
   description:
-    'Gaziantep geleneğiyle el yapımı baklava, kadayıf ve Türk tatlıları. Sade yağ ve taş öğütme Gaziantep fıstığıyla hazırlanır.',
+    'Gaziantep geleneğiyle el yapımı baklava, kadayıf ve Türk tatlıları. Sade koyun yağı ve taş öğütme Gaziantep fıstığıyla hazırlanır.',
   foundingDate: SITE.founded,
   servesCuisine: 'Turkish',
   priceRange: '₺₺',

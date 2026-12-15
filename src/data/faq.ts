@@ -30,8 +30,8 @@ export const FAQS: FAQ[] = [
       en: 'How long does baklava stay fresh?',
     },
     a: {
-      tr: 'Oda sıcaklığında 3 gün, buzdolabında 10 güne kadar. Buzdolabı rafömrünü uzatır ancak çıtırlığı azaltır; servis etmeden 30 dakika önce oda sıcaklığına çıkarmanızı öneririz. Dondurma önerilmez.',
-      en: '3 days at room temperature, up to 10 days refrigerated. Refrigeration extends shelf life but reduces crispiness; we recommend bringing baklava to room temperature 30 minutes before serving. Freezing is not recommended.',
+      tr: 'Oda sıcaklığında 3 gün. Buzdolabında saklamayın: hamurdaki nişasta soğukta daha hızlı bayatlar. Soğuk baklava bunun istisnasıdır; buzdolabında saklanır ve soğuk servis edilir. Dondurma önerilmez.',
+      en: '3 days at room temperature. Do not refrigerate: the starch in the pastry goes stale faster in the cold. Cold baklava is the exception; keep it in the fridge and serve it chilled. Freezing is not recommended.',
     },
   },
   {

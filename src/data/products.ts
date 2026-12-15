@@ -21,25 +21,17 @@ export const PRODUCTS: Product[] = [
   {
     slugTR: 'fistikli-baklava', slugEN: 'pistachio-baklava', category: 'baklava',
     nameTR: 'Fıstıklı Baklava', nameEN: 'Pistachio Baklava',
-    descTR: 'İnce el açması katlar, Gaziantep fıstığı ve sade yağ şerbetiyle',
-    descEN: 'Thin hand-rolled layers filled with Gaziantep pistachios, pure butter syrup',
+    descTR: 'İnce el açması katlar, Gaziantep fıstığı, sade koyun yağı ve şerbetle',
+    descEN: "Thin hand-rolled layers filled with Gaziantep pistachios, made with sheep's ghee and syrup",
     priceTR: '₺1.800/kg', priceEN: '₺1,800/kg',
     image: '/images/FistikliBaklavaMainpage.webp', imagePos: 'center 55%',
-  },
-  {
-    slugTR: 'cevizli-baklava', slugEN: 'walnut-baklava', category: 'baklava',
-    nameTR: 'Cevizli Baklava', nameEN: 'Walnut Baklava',
-    descTR: 'Çıtır yufka, taze çekilmiş ceviz ve aromatik şerbetle',
-    descEN: 'Crispy phyllo with freshly crushed walnuts and aromatic sherbet',
-    priceTR: '₺1.200/kg', priceEN: '₺1,200/kg',
-    image: '/images/Cevizli_Baklava.webp', imagePos: 'center 65%',
   },
   {
     slugTR: 'fistikli-kuru-baklava', slugEN: 'pistachio-dry-baklava', category: 'baklava',
     nameTR: 'Fıstıklı Kuru Baklava', nameEN: 'Pistachio Dry Baklava',
     descTR: 'Daha hafif şuruplu, ekstra çıtır katlar — kurusunu sevenlerin favorisi',
     descEN: 'Lighter syrup, extra-crisp layers — beloved by those who like it dry',
-    priceTR: '₺1.900/kg', priceEN: '₺1,900/kg',
+    priceTR: '₺1.800/kg', priceEN: '₺1,800/kg',
     image: '/images/fistikli-kuru-baklava.webp', imagePos: 'center 70%',
   },
   {
@@ -99,19 +91,11 @@ export const PRODUCTS: Product[] = [
     image: '/images/Fistikli-Baklava-Prens.webp', imagePos: 'center 65%',
   },
   {
-    slugTR: 'saray-sarma', slugEN: 'palace-roll', category: 'baklava',
-    nameTR: 'Saray Sarma — Ekstra Fıstıklı', nameEN: 'Palace Roll — Extra Pistachio',
-    descTR: 'Her katında ekstra fıstıklı saray sarması — gerçek bir Gaziantep klasiği',
-    descEN: 'Opulently filled palace rolls with extra pistachio in every layer — a true Gaziantep classic',
-    priceTR: '₺1.800/kg', priceEN: '₺1,800/kg',
-    image: '/images/SaraySarma.webp', imagePos: 'center 45%',
-  },
-  {
     slugTR: 'cevizli-ev-usulu-baklava', slugEN: 'walnut-home-style', category: 'baklava',
     nameTR: 'Cevizli Ev Usulü Baklava', nameEN: 'Walnut Home-Style Baklava',
     descTR: 'Geleneksel ev tarifi cevizli baklava — rustik, doyurucu katlar ve aromatik ceviz dolgusu',
     descEN: 'Traditional home-recipe walnut baklava — rustic, hearty layers with aromatic walnut filling',
-    priceTR: '₺1.250/kg', priceEN: '₺1,250/kg',
+    priceTR: '₺1.450/kg', priceEN: '₺1,450/kg',
     image: '/images/Cevizli-Vegan-Baklava-2.webp', imagePos: 'center 65%',
   },
   {
@@ -119,7 +103,7 @@ export const PRODUCTS: Product[] = [
     nameTR: 'Cevizli Dilber Dudağı', nameEN: 'Walnut Dilber Lip',
     descTR: 'Dudak şekilli cevizli hamur — narin görünüm, güçlü lezzet',
     descEN: 'Lip-shaped walnut pastry — delicate shape, bold flavour',
-    priceTR: '₺1.400/kg', priceEN: '₺1,400/kg',
+    priceTR: '₺1.600/kg', priceEN: '₺1,600/kg',
     image: '/images/CevizliDilberDudagi.webp', imagePos: 'center 65%',
   },
 
@@ -129,7 +113,7 @@ export const PRODUCTS: Product[] = [
     nameTR: 'Fıstıklı Düz Kadayıf', nameEN: 'Pistachio Plain Kadayıf',
     descTR: 'Bakır tavada pişirilmiş tel kadayıf, Gaziantep fıstığıyla',
     descEN: 'Shredded wheat cooked on copper stoves with Gaziantep pistachios',
-    priceTR: '₺1.500/kg', priceEN: '₺1,500/kg',
+    priceTR: '₺1.700/kg', priceEN: '₺1,700/kg',
     image: '/images/Fistikli-Duz-Kadayif.webp', imagePos: '40% 60%',
   },
   {
@@ -137,16 +121,8 @@ export const PRODUCTS: Product[] = [
     nameTR: 'Cevizli Düz Kadayıf', nameEN: 'Walnut Plain Kadayıf',
     descTR: 'Altın renkli tel hamur, cevizli, taş fırında pişirilmiş',
     descEN: 'Golden shredded pastry with walnuts, baked in a stone oven',
-    priceTR: '₺1.200/kg', priceEN: '₺1,200/kg',
+    priceTR: '₺1.400/kg', priceEN: '₺1,400/kg',
     image: '/images/Cevizli-Duz-Kadayif.webp', imagePos: 'center 60%',
-  },
-  {
-    slugTR: 'fistikli-hasir-kadayif', slugEN: 'pistachio-hasir-kadayif', category: 'kadayif',
-    nameTR: 'Fıstıklı Hasır Kadayıf', nameEN: 'Pistachio Hasır Kadayıf',
-    descTR: 'Ekstra ince örgülü kadayıf, bol fıstık dolgulu — çok çıtır',
-    descEN: 'Extra-thin woven kadayıf with a generous pistachio core — very crispy',
-    priceTR: '₺1.900/kg', priceEN: '₺1,900/kg',
-    image: '/images/Hasir_Kadayif.webp', imagePos: 'center center',
   },
   {
     slugTR: 'burma-kadayif', slugEN: 'burma-kadayif', category: 'kadayif',
@@ -159,9 +135,9 @@ export const PRODUCTS: Product[] = [
   {
     slugTR: 'bohca-kadayif', slugEN: 'bohca-kadayif', category: 'kadayif',
     nameTR: 'Bohça Kadayıf', nameEN: 'Packed Kadayıf (Bohça)',
-    descTR: 'Taze sütten yapılmış fıstıklı kaymakla sarılmış kadayıf',
-    descEN: 'Wrapped kadayıf with pistachio cream made from fresh milk',
-    priceTR: '₺1.900/kg', priceEN: '₺1,900/kg',
+    descTR: 'Antep fıstığı dolgusunun etrafına bohça gibi sarılmış kadayıf',
+    descEN: 'Kadayıf wrapped like a parcel around a pistachio filling',
+    priceTR: '₺2.200/kg', priceEN: '₺2,200/kg',
     image: '',
   },
 
@@ -197,14 +173,6 @@ export const PRODUCTS: Product[] = [
     descEN: 'Wild mountain berry meets classic baklava in a chilled masterpiece',
     priceTR: '₺1.600/kg', priceEN: '₺1,600/kg',
     image: '/images/Soguk-Baklava-Main-Page-2.webp', imagePos: 'center 65%',
-  },
-  {
-    slugTR: 'sutlu-nuriye', slugEN: 'sutlu-nuriye', category: 'cold',
-    nameTR: 'Sütlü Nuriye', nameEN: 'Milky Nuriye',
-    descTR: 'Hafif, sütlü baklava — tatlısını yumuşak ve kremsi sevenler için',
-    descEN: 'Light, milky baklava — for those who love their dessert soft and silky',
-    priceTR: '₺1.500/kg', priceEN: '₺1,500/kg',
-    image: '/images/Sutlu-Nuriye-Baklava.webp', imagePos: 'center 65%',
   },
 
   // ─── VEGAN ───

@@ -12,7 +12,6 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const PRODUCT_SLUGS = [
   ['fistikli-baklava', 'pistachio-baklava'],
-  ['cevizli-baklava', 'walnut-baklava'],
   ['fistikli-kuru-baklava', 'pistachio-dry-baklava'],
   ['ozel-sobiyet', 'special-sobiyet'],
   ['havuc-dilim-baklava', 'carrot-slice-baklava'],
@@ -21,22 +20,27 @@ const PRODUCT_SLUGS = [
   ['ozel-kare-fistikli-baklava', 'special-square-pistachio'],
   ['fistikli-kaymakli-sobiyet', 'pistachio-cream-sobiyet'],
   ['fistikli-prens-baklava', 'pistachio-prince-baklava'],
-  ['saray-sarma', 'palace-roll'],
   ['cevizli-ev-usulu-baklava', 'walnut-home-style'],
   ['cevizli-dilber-dudagi', 'walnut-dilber-lip'],
   ['fistikli-duz-kadayif', 'pistachio-plain-kadayif'],
   ['cevizli-duz-kadayif', 'walnut-plain-kadayif'],
-  ['fistikli-hasir-kadayif', 'pistachio-hasir-kadayif'],
   ['burma-kadayif', 'burma-kadayif'],
   ['bohca-kadayif', 'bohca-kadayif'],
   ['fistikli-soguk-baklava', 'pistachio-cold-baklava'],
   ['beyaz-cikolatali-soguk-baklava', 'white-chocolate-cold-baklava'],
   ['kirmizi-meyveli-soguk-baklava', 'red-berry-cold-baklava'],
   ['dag-meyveli-soguk-baklava', 'wild-berry-cold-baklava'],
-  ['sutlu-nuriye', 'sutlu-nuriye'],
   ['vegan-cevizli-baklava', 'vegan-walnut-baklava'],
   ['vegan-fistikli-burma-kadayif', 'vegan-pistachio-burma-kadayif'],
   ['vegan-hurmali-prens-baklava', 'vegan-date-prince-baklava'],
+];
+
+// Products taken off the site (2026-12-10, not on the shop menu): [oldTR, oldEN] -> closest live product [TR, EN].
+const REMOVED_PRODUCTS = [
+  [['cevizli-baklava', 'walnut-baklava'], ['cevizli-ev-usulu-baklava', 'walnut-home-style']],
+  [['saray-sarma', 'palace-roll'], ['fistikli-dolama', 'pistachio-roll']],
+  [['fistikli-hasir-kadayif', 'pistachio-hasir-kadayif'], ['burma-kadayif', 'burma-kadayif']],
+  [['sutlu-nuriye', 'sutlu-nuriye'], ['fistikli-soguk-baklava', 'pistachio-cold-baklava']],
 ];
 
 const BLOG_SLUGS = [
@@ -66,6 +70,15 @@ lines.push('# Product detail pages');
 for (const [slugTR, slugEN] of PRODUCT_SLUGS) {
   lines.push(`/Products/${slugEN}-tr.html /urunler/${slugTR} 301`);
   lines.push(`/Products/${slugEN}-en.html /en/products/${slugEN} 301`);
+}
+lines.push('');
+
+lines.push('# Removed products → closest live product');
+for (const [[oldTR, oldEN], [toTR, toEN]] of REMOVED_PRODUCTS) {
+  lines.push(`/urunler/${oldTR} /urunler/${toTR} 301`);
+  lines.push(`/en/products/${oldEN} /en/products/${toEN} 301`);
+  lines.push(`/Products/${oldEN}-tr.html /urunler/${toTR} 301`);
+  lines.push(`/Products/${oldEN}-en.html /en/products/${toEN} 301`);
 }
 lines.push('');
 

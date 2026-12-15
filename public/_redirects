@@ -13,8 +13,6 @@
 # Product detail pages
 /Products/pistachio-baklava-tr.html /urunler/fistikli-baklava 301
 /Products/pistachio-baklava-en.html /en/products/pistachio-baklava 301
-/Products/walnut-baklava-tr.html /urunler/cevizli-baklava 301
-/Products/walnut-baklava-en.html /en/products/walnut-baklava 301
 /Products/pistachio-dry-baklava-tr.html /urunler/fistikli-kuru-baklava 301
 /Products/pistachio-dry-baklava-en.html /en/products/pistachio-dry-baklava 301
 /Products/special-sobiyet-tr.html /urunler/ozel-sobiyet 301
@@ -31,8 +29,6 @@
 /Products/pistachio-cream-sobiyet-en.html /en/products/pistachio-cream-sobiyet 301
 /Products/pistachio-prince-baklava-tr.html /urunler/fistikli-prens-baklava 301
 /Products/pistachio-prince-baklava-en.html /en/products/pistachio-prince-baklava 301
-/Products/palace-roll-tr.html /urunler/saray-sarma 301
-/Products/palace-roll-en.html /en/products/palace-roll 301
 /Products/walnut-home-style-tr.html /urunler/cevizli-ev-usulu-baklava 301
 /Products/walnut-home-style-en.html /en/products/walnut-home-style 301
 /Products/walnut-dilber-lip-tr.html /urunler/cevizli-dilber-dudagi 301
@@ -41,8 +37,6 @@
 /Products/pistachio-plain-kadayif-en.html /en/products/pistachio-plain-kadayif 301
 /Products/walnut-plain-kadayif-tr.html /urunler/cevizli-duz-kadayif 301
 /Products/walnut-plain-kadayif-en.html /en/products/walnut-plain-kadayif 301
-/Products/pistachio-hasir-kadayif-tr.html /urunler/fistikli-hasir-kadayif 301
-/Products/pistachio-hasir-kadayif-en.html /en/products/pistachio-hasir-kadayif 301
 /Products/burma-kadayif-tr.html /urunler/burma-kadayif 301
 /Products/burma-kadayif-en.html /en/products/burma-kadayif 301
 /Products/bohca-kadayif-tr.html /urunler/bohca-kadayif 301
@@ -55,14 +49,30 @@
 /Products/red-berry-cold-baklava-en.html /en/products/red-berry-cold-baklava 301
 /Products/wild-berry-cold-baklava-tr.html /urunler/dag-meyveli-soguk-baklava 301
 /Products/wild-berry-cold-baklava-en.html /en/products/wild-berry-cold-baklava 301
-/Products/sutlu-nuriye-tr.html /urunler/sutlu-nuriye 301
-/Products/sutlu-nuriye-en.html /en/products/sutlu-nuriye 301
 /Products/vegan-walnut-baklava-tr.html /urunler/vegan-cevizli-baklava 301
 /Products/vegan-walnut-baklava-en.html /en/products/vegan-walnut-baklava 301
 /Products/vegan-pistachio-burma-kadayif-tr.html /urunler/vegan-fistikli-burma-kadayif 301
 /Products/vegan-pistachio-burma-kadayif-en.html /en/products/vegan-pistachio-burma-kadayif 301
 /Products/vegan-date-prince-baklava-tr.html /urunler/vegan-hurmali-prens-baklava 301
 /Products/vegan-date-prince-baklava-en.html /en/products/vegan-date-prince-baklava 301
+
+# Removed products → closest live product
+/urunler/cevizli-baklava /urunler/cevizli-ev-usulu-baklava 301
+/en/products/walnut-baklava /en/products/walnut-home-style 301
+/Products/walnut-baklava-tr.html /urunler/cevizli-ev-usulu-baklava 301
+/Products/walnut-baklava-en.html /en/products/walnut-home-style 301
+/urunler/saray-sarma /urunler/fistikli-dolama 301
+/en/products/palace-roll /en/products/pistachio-roll 301
+/Products/palace-roll-tr.html /urunler/fistikli-dolama 301
+/Products/palace-roll-en.html /en/products/pistachio-roll 301
+/urunler/fistikli-hasir-kadayif /urunler/burma-kadayif 301
+/en/products/pistachio-hasir-kadayif /en/products/burma-kadayif 301
+/Products/pistachio-hasir-kadayif-tr.html /urunler/burma-kadayif 301
+/Products/pistachio-hasir-kadayif-en.html /en/products/burma-kadayif 301
+/urunler/sutlu-nuriye /urunler/fistikli-soguk-baklava 301
+/en/products/sutlu-nuriye /en/products/pistachio-cold-baklava 301
+/Products/sutlu-nuriye-tr.html /urunler/fistikli-soguk-baklava 301
+/Products/sutlu-nuriye-en.html /en/products/pistachio-cold-baklava 301
 
 # Blog listings
 /Blog /blog 301

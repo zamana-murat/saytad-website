@@ -84,14 +84,14 @@ export const BLOG_POSTS: BlogPost[] = [
         <p>"Her yufka katında bir karar var — biraz daha ileri mi gideyim, yoksa burada mı durayım. En iyi baklava tam bu sınırda, yeterince ince ile fazla ince arasındaki o son milimetrede yaşar."</p>
       </div>
 
-      <h2>Sade Yağ: <em>Sessiz Mimar</em></h2>
+      <h2>Sade Koyun Yağı: <em>Sessiz Mimar</em></h2>
 
       <p>
-        Yufka yapıysa, sade yağ — tereyağından elde edilen sadeyağ — ruhtur. Her tek yufka katının arasına bir fırça, ince bir ılık saf tereyağı filmi bırakır. Su yok. Süt katıları yok. Yalnızca saf yağ; ısıtıldığında, olağan tereyağında doğal olarak bulunan proteinlerden ve laktozdan ayrılmış şeffaf altın bir sıvıya dönüşür. Bu arıtma süreci iki nedenden dolayı zorunludur. Birincisi, süt katıları baklavanın pişirildiği sıcaklıklarda yanar; katları acılaştırır ve eşitsiz renklendirir. İkincisi, arıtılmamış tereyağındaki su içeriği tepsi içinde buhar yaratır; ayrı ve çıtır kalması gereken katları yumuşatır. Saf tereyağının bu başarısızlıkların hiçbiri yoktur.
+        Yufka baklavanın iskeletiyse sade koyun yağı ruhudur. Bu yağ, koyun sütünden yapılan tereyağı arıtılarak elde edilir. Usta her yufka katının arasına fırçayla ince, ılık bir yağ tabakası sürer. Arıtılmış yağda su ve süt katısı kalmaz: tereyağı ısıtıldığında içindeki protein ve laktoz ayrılır, geriye berrak, altın renkli bir yağ kalır. Arıtma iki nedenle şart. Süt katıları baklavanın piştiği sıcaklıkta yanar, katları acılaştırır ve rengi eşitsiz yapar. Arıtılmamış tereyağındaki su ise tepside buhar yapar ve ayrı, çıtır kalması gereken katları yumuşatır. Sade yağda bu sorunların ikisi de yoktur.
       </p>
 
       <p>
-        Tereyağının kalitesi, başka herhangi bir malzemeden — undan, hatta fıstıktan bile — daha fazla baklavanın kalitesini belirler. Bu, farkı hiç tatmamış insanları şaşırtan bir iddiadır; ama tartışmasız doğrudur. Güneydoğu Anadolu yaylalarının aromatik ot ve çimlerinde otlayan koyunların sütünden üretilen tereyağı, genel inek sütü tereyağıyla kopyalanamayan karmaşık, hafif yoğun bir zenginliğe sahiptir. Bu ince bir fark değildir; şekerlenmiş börek gibi tatton, bir manzara gibi tatan baklava arasındaki farktır.
+        Baklavanın kalitesini undan da fıstıktan da çok yağ belirler. Farkı hiç tatmamış biri buna şaşırabilir, ama doğrudur. Güneydoğu Anadolu yaylalarında aromatik ot ve çimlerle beslenen koyunların sütünden yapılan tereyağı, sıradan inek tereyağında bulunmayan yoğun, hafif keskin bir zenginlik taşır. Saytad'da bu yüzden yalnızca sade koyun yağı kullanıyoruz. Fark küçük değildir: biri şekerli hamur gibi, öteki geldiği toprak gibi tadar.
       </p>
 
       <figure class="article-img">
@@ -143,7 +143,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h2>Fırını Okumak: <em>Pişirme</em></h2>
 
       <p>
-        Baklava alçak ve yavaş pişirilir. Yüksek ısı yüzeyi çok hızlı pişirir; iç kısım çıtırlamaya ve tereyağı her sayfaya tam nüfuz etmeye fırsat bulmadan üst katları koyulaştırır. Amaç nazik ve sürekli bir ısıdır — tipik olarak 160 ila 170 derece Celsius — bu, katlar arasındaki tereyağının yavaş yavaş köpürmesine, ayrışmasına ve su içeriğini buharlaştırmasına olanak tanıyarak her katmanın komşusundan kabarmış ve ayrılmış olarak pişmesini teşvik eder.
+        Baklava alçak ve yavaş pişirilir. Yüksek ısı yüzeyi çok hızlı pişirir; iç kısım çıtırlamaya ve sade yağ her sayfaya tam nüfuz etmeye fırsat bulmadan üst katları koyulaştırır. Amaç nazik ve sürekli bir ısıdır — tipik olarak 160 ila 170 derece Celsius — bu, katlar arasındaki sade yağın yavaş yavaş köpürmesine, ayrışmasına ve su içeriğini buharlaştırmasına olanak tanıyarak her katmanın komşusundan kabarmış ve ayrılmış olarak pişmesini teşvik eder.
       </p>
 
       <p>
@@ -183,7 +183,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h2>Her Tepsi Bir <em>Süreklilik</em></h2>
 
       <p>
-        Saytad'da 2007'den bu yana baklava yapıyoruz ve bu yıllar içinde yüz binlerce tepsi ürettik. Sıcaklıkları ayarladık, fıstık öğütme boyutlarını denedik, farklı çiftliklerden tereyağı temin ettik ve ölçebildiğimiz her değişkeni geliştirdik. Hiçbir zaman değiştirmediğimiz şey temel yaklaşım: aynı yufka inceliği, aynı sade yağ, aynı Gaziantep fıstıkları, aynı soğuk şerbet kuralı. Değişime muktedir olmadığımız için değil; denediğimiz hiçbir değişiklik zaten işe yarayanı iyileştirmedi diye.
+        Saytad'da 2007'den bu yana baklava yapıyoruz ve bu yıllar içinde yüz binlerce tepsi ürettik. Sıcaklıkları ayarladık, fıstık öğütme boyutlarını denedik, farklı çiftliklerden koyun tereyağı temin ettik ve ölçebildiğimiz her değişkeni geliştirdik. Hiçbir zaman değiştirmediğimiz şey temel yaklaşım: aynı yufka inceliği, aynı sade koyun yağı, aynı Gaziantep fıstıkları, aynı soğuk şerbet kuralı. Değişime muktedir olmadığımız için değil; denediğimiz hiçbir değişiklik zaten işe yarayanı iyileştirmedi diye.
       </p>
 
       <p>
@@ -238,18 +238,18 @@ export const BLOG_POSTS: BlogPost[] = [
         <p>"In every layer of yufka there is a decision — to push a little further, or to stop. The best baklava lives in that margin, that final millimetre between thin enough and too thin."</p>
       </div>
 
-      <h2>Clarified Butter: <em>The Silent Architect</em></h2>
+      <h2>Clarified Sheep's Butter: <em>The Silent Architect</em></h2>
 
       <p>
-        If yufka is the structure, clarified butter — sadeyağ, derived from tereyağı — is the soul. Between every single layer of phyllo, a pastry brush deposits a thin film of warm, pure butterfat. No water. No milk solids. Only the pure fat, which when heated becomes a transparent golden liquid that has been separated from the proteins and lactose naturally present in ordinary butter. This process of clarification — achieved by melting butter gently over low heat, allowing the solids to sink, and carefully ladling away the clear fat — is essential for two reasons. First, milk solids burn at the temperatures used to bake baklava, turning the layers bitter and unevenly coloured. Second, water content in unclarified butter creates steam inside the tray, softening layers that should remain distinct and crisp. Pure butterfat has neither of these failings.
+        If yufka is the structure of baklava, clarified sheep's butter (sade koyun yağı) is its soul. Between every layer of phyllo, a pastry brush leaves a thin film of warm, pure fat with no water and no milk solids in it. Clarifying means melting the butter gently over low heat, letting the solids sink, and ladling off the clear fat; the proteins and lactose stay behind, and what remains is a transparent golden liquid. This matters for two reasons. Milk solids burn at the temperatures used to bake baklava, which turns the layers bitter and colours them unevenly. And the water in unclarified butter turns to steam inside the tray, softening layers that should stay distinct and crisp. Clarified butter has neither problem.
       </p>
 
       <p>
-        The quality of the butter determines the quality of the baklava more than any other single ingredient — more than the flour, more even than the nuts. This is a claim that surprises people who have never tasted the difference, but it is unambiguously true. Butter produced from the milk of sheep grazing on the aromatic herbs and grasses of southeastern Anatolian highlands has a complex, slightly gamey richness that cannot be replicated by generic cow-milk butter. It is not a subtle difference; it is the difference between a baklava that tastes like sweetened pastry and one that tastes like a landscape. At Saytad, we render our clarified butter slowly, over a low flame, taking care never to let the solids caramelise before they can be removed. The result is a pure, golden, extraordinarily fragrant fat that smells faintly of honey even before it reaches the pastry.
+        The fat decides the quality of baklava more than any other ingredient, more than the flour and more even than the nuts. People who have never tasted the difference are often surprised by that, but it is true. Butter made from the milk of sheep grazing on the aromatic herbs and grasses of the southeastern Anatolian highlands has a complex, slightly gamey richness that ordinary cow's butter does not have. That is why Saytad uses only clarified sheep's butter. The difference is large: one baklava tastes like sweetened pastry, the other tastes like a landscape. We render the butter slowly over a low flame and never let the solids caramelise before they can be removed. The result is a pure, golden, very fragrant fat that smells faintly of honey before it ever reaches the pastry.
       </p>
 
       <p>
-        The application of butter is itself a skill. Too little, and the layers fuse together in the oven, losing their individual identity and becoming a dense slab rather than a cascade of distinct, papery strata. Too much, and the baklava is greasy and heavy, the clarified fat pooling at the base of the tray and soaking the bottom layers through. The correct amount — which no recipe can specify precisely, because it depends on the thickness of the yufka sheets and the water content of the particular butter — is somewhere between these extremes, applied in a thin, even film with a soft brush, working quickly before the sheet dries and becomes brittle. Each layer is buttered. Every single one. Forty layers means forty applications. There are no shortcuts and no layers that can be left dry without the finished product betraying exactly where the shortcut was taken.
+        The application of butter is itself a skill. Too little, and the layers fuse together in the oven, losing their individual identity and becoming a dense slab rather than a cascade of distinct, papery strata. Too much, and the baklava is greasy and heavy, the clarified fat pooling at the base of the tray and soaking the bottom layers through. The correct amount — which no recipe can specify precisely, because it depends on the thickness of the yufka sheets and the water content of each batch of sheep's butter — is somewhere between these extremes, applied in a thin, even film with a soft brush, working quickly before the sheet dries and becomes brittle. Each layer is brushed. Every single one. Forty layers means forty applications. There are no shortcuts and no layers that can be left dry without the finished product betraying exactly where the shortcut was taken.
       </p>
 
       <figure class="article-img">
@@ -274,20 +274,20 @@ export const BLOG_POSTS: BlogPost[] = [
       <h2>The Assembly: <em>Forty Layers of Precision</em></h2>
 
       <p>
-        The assembly of a tray of baklava is one of the more meditative tasks in the pastry kitchen. It requires sustained attention to detail over a period of forty-five minutes to an hour, and it rewards that attention with a product whose quality is directly proportional to the care invested. The copper tray — traditionally round, though rectangular trays are now common — is first brushed generously with clarified butter to prevent sticking and encourage the base layers to crisp properly during baking.
+        The assembly of a tray of baklava is one of the more meditative tasks in the pastry kitchen. It requires sustained attention to detail over a period of forty-five minutes to an hour, and it rewards that attention with a product whose quality is directly proportional to the care invested. The copper tray — traditionally round, though rectangular trays are now common — is first brushed generously with clarified sheep's butter to prevent sticking and encourage the base layers to crisp properly during baking.
       </p>
 
       <p>
-        The first twelve to fifteen sheets of yufka go in without filling — plain phyllo sheets, each buttered individually, building a base that will provide structural support for the nut layer and eventually absorb the syrup from below, becoming the dense, syrup-laden foundation of the finished product. These base layers are where the most butter is concentrated; they need to be the most robustly structured part of the baklava, and a generous application of ghee here is not extravagance but engineering. Then comes the pistachio layer — spread evenly, to within a centimetre of the tray's edge, no thicker in the centre than at the corners. Evenness is critical. A thicker filling in the centre means the centre will bake differently than the edges, and the syrup will penetrate unevenly. The remaining sheets of yufka go over the filling, each one buttered, until the top layer is sealed. A final generous brushing of warm ghee over the uppermost sheet gives the baklava its characteristic golden gloss.
+        The first twelve to fifteen sheets of yufka go in without filling — plain phyllo sheets, each buttered individually, building a base that will provide structural support for the nut layer and eventually absorb the syrup from below, becoming the dense, syrup-laden foundation of the finished product. These base layers are where the most ghee is concentrated; they need to be the most robustly structured part of the baklava, and a generous application of ghee here is not extravagance but engineering. Then comes the pistachio layer — spread evenly, to within a centimetre of the tray's edge, no thicker in the centre than at the corners. Evenness is critical. A thicker filling in the centre means the centre will bake differently than the edges, and the syrup will penetrate unevenly. The remaining sheets of yufka go over the filling, each one buttered, until the top layer is sealed. A final generous brushing of warm ghee over the uppermost sheet gives the baklava its characteristic golden gloss.
       </p>
 
       <p>
-        The ratio of phyllo to filling is one of the most debated variables in baklava-making. Too many layers relative to the nut content and the baklava becomes dry and bland, a vehicle for butter rather than an expression of pistachio. Too little phyllo and the baklava collapses during cutting, the filling spilling out rather than being held cleanly between layers. The classic Gaziantep ratio — which Saytad follows — concentrates on achieving a balance where each bite delivers an equal proportion of crisp pastry and intensely nutty filling, with neither dominating.
+        The ratio of phyllo to filling is one of the most debated variables in baklava-making. Too many layers relative to the nut content and the baklava becomes dry and bland, a vehicle for ghee rather than an expression of pistachio. Too little phyllo and the baklava collapses during cutting, the filling spilling out rather than being held cleanly between layers. The classic Gaziantep ratio — which Saytad follows — concentrates on achieving a balance where each bite delivers an equal proportion of crisp pastry and intensely nutty filling, with neither dominating.
       </p>
 
       <figure class="article-img">
-        <img src="/images/Post1-3.webp" height="768" width="1360" alt="The layering process — each sheet of yufka brushed with clarified butter" loading="lazy">
-        <figcaption>The assembly of a baklava tray is one of the most meditative tasks in the pastry kitchen. Each sheet of yufka is centred by eye — never measured — and brushed with warm clarified butter before the next is laid. Even the slightest variation in pressure or angle accumulates visibly across forty layers. It is the kind of work that rewards practice with perfection, and punishes impatience with a finished product that is slightly, undeniably, wrong.</figcaption>
+        <img src="/images/Post1-3.webp" height="768" width="1360" alt="The layering process — each sheet of yufka brushed with clarified sheep's butter" loading="lazy">
+        <figcaption>The assembly of a baklava tray is one of the most meditative tasks in the pastry kitchen. Each sheet of yufka is centred by eye — never measured — and brushed with warm clarified sheep's butter before the next is laid. Even the slightest variation in pressure or angle accumulates visibly across forty layers. It is the kind of work that rewards practice with perfection, and punishes impatience with a finished product that is slightly, undeniably, wrong.</figcaption>
       </figure>
 
       <h2>Cut Before You Bake: <em>A Counterintuitive Essential</em></h2>
@@ -309,11 +309,11 @@ export const BLOG_POSTS: BlogPost[] = [
       <h2>Reading the Oven: <em>The Bake</em></h2>
 
       <p>
-        Baklava is baked low and slow — a principle that applies equally to traditional wood-fired ovens and modern electric or gas alternatives. High heat cooks the surface too quickly, turning the top layers dark before the interior has had time to crisp and the butter has fully permeated each sheet. The goal is a gentle, sustained heat — typically around 160 to 170 degrees Celsius — that allows the butter between the layers to foam, separate, and evaporate its water content gradually, encouraging each layer to puff and separate from its neighbours.
+        Baklava is baked low and slow — a principle that applies equally to traditional wood-fired ovens and modern electric or gas alternatives. High heat cooks the surface too quickly, turning the top layers dark before the interior has had time to crisp and the ghee has fully permeated each sheet. The goal is a gentle, sustained heat — typically around 160 to 170 degrees Celsius — that allows the ghee between the layers to foam, separate, and evaporate its water content gradually, encouraging each layer to puff and separate from its neighbours.
       </p>
 
       <p>
-        The visual stages of a properly baking baklava are as instructive as any thermometer. At first, nothing visible happens: the tray sits pale and flat, looking much as it did when it entered the oven. After twenty minutes or so, the edges begin to show the first hint of gold — the butter nearest the tray's rim is cooking first, where the metal conducts the most heat. At thirty to forty minutes, depending on the oven, the colour begins to spread inward from the edges and outward from the cuts, the fat in the phyllo layers rendering and the surfaces beginning to take on their characteristic amber hue. The moment to watch for — the moment that separates a properly judged bake from one pulled either too early or too late — is when the entire surface has reached a uniform, deep amber-gold, with no pale patches and no dark spots. At that point, and only at that point, the tray is removed.
+        The visual stages of a properly baking baklava are as instructive as any thermometer. At first, nothing visible happens: the tray sits pale and flat, looking much as it did when it entered the oven. After twenty minutes or so, the edges begin to show the first hint of gold — the ghee nearest the tray's rim is cooking first, where the metal conducts the most heat. At thirty to forty minutes, depending on the oven, the colour begins to spread inward from the edges and outward from the cuts, the fat in the phyllo layers rendering and the surfaces beginning to take on their characteristic amber hue. The moment to watch for — the moment that separates a properly judged bake from one pulled either too early or too late — is when the entire surface has reached a uniform, deep amber-gold, with no pale patches and no dark spots. At that point, and only at that point, the tray is removed.
       </p>
 
       <p>
@@ -322,7 +322,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <figure class="article-img">
         <img src="/images/Post1-4.webp" height="784" width="1168" alt="A freshly baked tray of Antep baklava, uniform deep amber-gold from the oven" loading="lazy">
-        <figcaption>A properly baked tray of Antep baklava emerges from the oven at a uniform deep amber-gold — no pale patches at the centre, no darkened corners at the edges. The surface still glistens with clarified butter, and the pre-baked diamond cuts have opened fractionally as the pastry puffed and crisped during its time in the heat. The smell at this exact moment — toasted phyllo, warm butter, hint of pistachio — is one of the most instantly recognisable aromas in the Turkish pastry kitchen.</figcaption>
+        <figcaption>A properly baked tray of Antep baklava emerges from the oven at a uniform deep amber-gold — no pale patches at the centre, no darkened corners at the edges. The surface still glistens with ghee, and the pre-baked diamond cuts have opened fractionally as the pastry puffed and crisped during its time in the heat. The smell at this exact moment — toasted phyllo, warm butter, hint of pistachio — is one of the most instantly recognisable aromas in the Turkish pastry kitchen.</figcaption>
       </figure>
 
       <h2>The Syrup: <em>Chemistry in a Copper Pan</em></h2>
@@ -350,7 +350,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </p>
 
       <p>
-        The ideal eating window for baklava is a question that generates strong opinions. Many traditionalists insist that baklava is best on the day it is made, before the syrup has fully penetrated and while the surface still has maximum crispness. Others argue that twenty-four-hour-old baklava, where the syrup has fully distributed and the flavours have had time to integrate, represents the perfection of the form. There is truth in both positions. Fresh baklava has a vivid, almost aggressive quality — the butter is still warm in the memory of the pastry, the pistachio sharp and immediate, the syrup present on the tongue as a distinct sensation rather than a diffuse sweetness. Day-old baklava is rounder, more harmonious, the flavours having settled into a unified whole. At Saytad, we prepare fresh each morning and consider both stages worthy. We simply encourage you not to wait longer than forty-eight hours, after which the surface softness overtakes the crispness entirely and the baklava becomes, however deliciously, a different dessert.
+        The ideal eating window for baklava is a question that generates strong opinions. Many traditionalists insist that baklava is best on the day it is made, before the syrup has fully penetrated and while the surface still has maximum crispness. Others argue that twenty-four-hour-old baklava, where the syrup has fully distributed and the flavours have had time to integrate, represents the perfection of the form. There is truth in both positions. Fresh baklava has a vivid, almost aggressive quality — the ghee is still warm in the memory of the pastry, the pistachio sharp and immediate, the syrup present on the tongue as a distinct sensation rather than a diffuse sweetness. Day-old baklava is rounder, more harmonious, the flavours having settled into a unified whole. At Saytad, we prepare fresh each morning and consider both stages worthy. We simply encourage you not to wait longer than forty-eight hours, after which the surface softness overtakes the crispness entirely and the baklava becomes, however deliciously, a different dessert.
       </p>
 
       <figure class="article-img">
@@ -397,7 +397,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h2>How to Eat Baklava <em>at Its Best</em></h2>
 
       <p>
-        Baklava should never be eaten cold. This is one of the few absolute rules in the world of Turkish sweets, and it applies regardless of how tempting it is to cut straight into a box that has just arrived from the pastry shop. Cold baklava has contracted fats and a hardened syrup; the layers are stiff, the flavours muted, the texture dull. Room temperature — not warm, not cold, simply at the ambient temperature of a comfortable room — is when baklava is best. If you have refrigerated baklava for any reason, allow it to come fully to room temperature before eating, which will take at least forty-five minutes.
+        Baklava should never be eaten cold. This is one of the few absolute rules in the world of Turkish sweets, and it applies regardless of how tempting it is to cut straight into a box that has just arrived from the pastry shop. Cold baklava has contracted fats and a hardened syrup; the layers are stiff, the flavours muted, the texture dull. Room temperature — not warm, not cold, simply at the ambient temperature of a comfortable room — is when baklava is best. Do not keep baklava in the fridge: the starch in the pastry goes stale faster in the cold.
       </p>
 
       <p>
@@ -411,7 +411,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h2>Every Tray Is a <em>Continuation</em></h2>
 
       <p>
-        We have been making baklava at Saytad since 1983, and in those forty-three years we have made hundreds of thousands of trays. We have adjusted temperatures, experimented with pistachio grind sizes, sourced butter from different farms, and refined every variable we could measure. What we have never done is change the fundamental approach: the same yufka thinness, the same ghee, the same Gaziantep pistachios, the same cold-syrup rule. Not because we are incapable of change, but because no change we have tried has improved on what was already working.
+        We have been making baklava at Saytad since 1983, and in those forty-three years we have made hundreds of thousands of trays. We have adjusted temperatures, experimented with pistachio grind sizes, sourced sheep's butter from different farms, and refined every variable we could measure. What we have never done is change the fundamental approach: the same yufka thinness, the same sheep's ghee, the same Gaziantep pistachios, the same cold-syrup rule. Not because we are incapable of change, but because no change we have tried has improved on what was already working.
       </p>
 
       <p>
@@ -434,7 +434,7 @@ export const BLOG_POSTS: BlogPost[] = [
     heroImage: "/images/Post2-Header.webp",
     cardImage: "/images/Soguk_Baklava_Main_Page.webp",
     overlayTag: { tr: `Yenilik`, en: `Innovation` },
-    excerpt: { tr: `Soğuk baklavayı ilk sıcak bir İstanbul yazında denedik. Taze yapılan bir tepsinin buzdolabına konulmasıyla başlayan mutlu bir kaza, imza ürünlerimizden birine dönüştü. Soğuk baklava daha ipeksi bir dokuya ve daha narin bir tatlılığa sahip; sıcak şerbetin keskinliği olmadan fıstık ve tereyağını ön plana çıkarıyor.`, en: `We first experimented with chilled baklava on a sweltering Istanbul summer. What began as a happy accident — a tray of freshly made baklava placed in the refrigerator — became one of our signature creations. Cold baklava has a silkier texture and a more delicate sweetness, letting the pistachio and butter shine through without the sharpness of warm syrup.` },
+    excerpt: { tr: `Soğuk baklavayı ilk sıcak bir İstanbul yazında denedik. Taze yapılan bir tepsinin buzdolabına konulmasıyla başlayan mutlu bir kaza, imza ürünlerimizden birine dönüştü. Soğuk baklava daha ipeksi bir dokuya ve daha narin bir tatlılığa sahip; sıcak şerbetin keskinliği olmadan fıstık ve sade koyun yağını ön plana çıkarıyor.`, en: `We first experimented with chilled baklava on a sweltering Istanbul summer. What began as a happy accident — a tray of freshly made baklava placed in the refrigerator — became one of our signature creations. Cold baklava has a silkier texture and a more delicate sweetness, letting the pistachio and sheep's butter shine through without the sharpness of warm syrup.` },
     lead: { tr: `Gelenek bir kafes değildir. Bir temeldir. Bazen yüzyıllarca birikmiş bilgelikle yapılacak en saygılı şey şu soruyu sormaktır: tamamen farklı bir şey denersek ne olur?`, en: `Tradition is not a cage. It is a foundation. And sometimes, the most respectful thing you can do with centuries of accumulated wisdom is to ask: what happens if we try something entirely different?` },
     body: {
       tr: `<p>
@@ -724,7 +724,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </p>
 
       <p>
-        Bu kulağa geldiğinden daha zordu. Otantik Antep baklavası, başka yerlerdeki ticari çeşitlerin aksine doğrudan Gaziantep bağlarından temin edilmiş taş öğütme fıstık gerektirir. Saf sade yağ ister; maliyetleri düşürmek için bitkisel yağ katan daha az titiz üreticilerin kestirme yollarından hiçbiri olmadan yavaş ve dikkatli bir şekilde eritilmiş. El açması yufka ister; hiçbir makinenin ulaşamadığı inceliğe uzman ellerce gerilmiş. Ve taze hazırlanmış, tam doğru sıcaklıkta dökülen ve pastaya kendi temposunda sinmesi bırakılan şerbet ister. İrfan ve Bülent, tüm bu taviz verilemezlerin yalnızca başlangıç noktası — hiçbir şeyin mutfaktan düşük çıkamayacağı en az standart — olduğu bir üretim ortamı kurdu.
+        Bu kulağa geldiğinden daha zordu. Otantik Antep baklavası, başka yerlerdeki ticari çeşitlerin aksine doğrudan Gaziantep bağlarından temin edilmiş taş öğütme fıstık gerektirir. Sade koyun yağı ister; maliyetleri düşürmek için bitkisel yağ katan daha az titiz üreticilerin kestirme yollarından hiçbiri olmadan yavaş ve dikkatli bir şekilde eritilmiş. El açması yufka ister; hiçbir makinenin ulaşamadığı inceliğe uzman ellerce gerilmiş. Ve taze hazırlanmış, tam doğru sıcaklıkta dökülen ve pastaya kendi temposunda sinmesi bırakılan şerbet ister. İrfan ve Bülent, tüm bu taviz verilemezlerin yalnızca başlangıç noktası — hiçbir şeyin mutfaktan düşük çıkamayacağı en az standart — olduğu bir üretim ortamı kurdu.
       </p>
 
       <p>
@@ -738,7 +738,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </p>
 
       <p>
-        Fıstığımızı hâlâ doğrudan Gaziantep'ten alıyoruz. Sade yağımızı hâlâ kendimiz eritiyoruz. Yufkamızı hâlâ elle, Antep geleneğinde, hiçbir ticari yufka üreticisinin kopyalayamadığı bir inceliğe açıyoruz. Şerbetimizi hâlâ zanaatın gerektirdiği sabır ve titizlikle döküyoruz. Bunlar geçmişe romantik jestler değil. Saytad'ın baklavasının bu şekilde tatmasını sağlayan özgün teknik seçimler — ve her tepsimizi Gaziantep bağlarına, Adil Özsaygılı'nın İstanbul'daki sofrasına ve kalitesizliğin hiçbir zaman kabul edilemeyeceği inancına bağlayan seçimler.
+        Fıstığımızı hâlâ doğrudan Gaziantep'ten alıyoruz. Sade koyun yağımızı hâlâ kendimiz eritiyoruz. Yufkamızı hâlâ elle, Antep geleneğinde, hiçbir ticari yufka üreticisinin kopyalayamadığı bir inceliğe açıyoruz. Şerbetimizi hâlâ zanaatın gerektirdiği sabır ve titizlikle döküyoruz. Bunlar geçmişe romantik jestler değil. Saytad'ın baklavasının bu şekilde tatmasını sağlayan özgün teknik seçimler — ve her tepsimizi Gaziantep bağlarına, Adil Özsaygılı'nın İstanbul'daki sofrasına ve kalitesizliğin hiçbir zaman kabul edilemeyeceği inancına bağlayan seçimler.
       </p>
 
       <p>
@@ -836,7 +836,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </p>
 
       <p>
-        This was harder than it sounds. Authentic Antep baklava demands stone-ground pistachios sourced directly from Gaziantep's orchards — not the commercial varieties available elsewhere, which are larger, less intensely flavoured, and processed in ways that sacrifice the vibrancy of colour and taste that defines genuine Antep fıstığı. It demands pure clarified butter, rendered slowly and carefully, with none of the vegetable oil shortcuts that allow lesser producers to cut costs. It demands hand-rolled yufka, stretched by skilled hands to a translucency that no machine has matched. And it demands syrup made fresh, poured at precisely the right temperature, and allowed to settle into the pastry at its own pace. İrfan and Bülent built a production environment where all of these non-negotiables were simply the baseline — the minimum standard below which nothing left the kitchen.
+        This was harder than it sounds. Authentic Antep baklava demands stone-ground pistachios sourced directly from Gaziantep's orchards — not the commercial varieties available elsewhere, which are larger, less intensely flavoured, and processed in ways that sacrifice the vibrancy of colour and taste that defines genuine Antep fıstığı. It demands pure clarified sheep's butter, rendered slowly and carefully, with none of the vegetable oil shortcuts that allow lesser producers to cut costs. It demands hand-rolled yufka, stretched by skilled hands to a translucency that no machine has matched. And it demands syrup made fresh, poured at precisely the right temperature, and allowed to settle into the pastry at its own pace. İrfan and Bülent built a production environment where all of these non-negotiables were simply the baseline — the minimum standard below which nothing left the kitchen.
       </p>
 
       <p>
@@ -850,11 +850,11 @@ export const BLOG_POSTS: BlogPost[] = [
       </p>
 
       <p>
-        We still source our pistachios directly from Gaziantep. We still render our own clarified butter. We still roll yufka by hand, in the Antep tradition, to a thinness that no commercial phyllo manufacturer has replicated. We still pour our syrup with the patience and precision that the craft demands. These are not romantic gestures toward a lost past. They are the specific, technical choices that make Saytad's baklava taste the way it does — and they are the choices that connect every tray we make to the orchards of Gaziantep, to Adil Özsaygılı's table in Istanbul, and to the conviction, shared across three generations of the same family, that quality is never a variable.
+        We still source our pistachios directly from Gaziantep. We still render our own clarified sheep's butter. We still roll yufka by hand, in the Antep tradition, to a thinness that no commercial phyllo manufacturer has replicated. We still pour our syrup with the patience and precision that the craft demands. These are not romantic gestures toward a lost past. They are the specific, technical choices that make Saytad's baklava taste the way it does — and they are the choices that connect every tray we make to the orchards of Gaziantep, to Adil Özsaygılı's table in Istanbul, and to the conviction, shared across three generations of the same family, that quality is never a variable.
       </p>
 
       <p>
-        Baklava is a form of memory. It is the way a family from Gaziantep keeps faith with the city that made them, long after the distance between the two has grown to hundreds of kilometres and many decades. Every tray Saytad makes is a continuation of that faithfulness. Gaziantep is still here — in the pistachios, in the butter, in the craft, and in the name of a family that never forgot where it came from.
+        Baklava is a form of memory. It is the way a family from Gaziantep keeps faith with the city that made them, long after the distance between the two has grown to hundreds of kilometres and many decades. Every tray Saytad makes is a continuation of that faithfulness. Gaziantep is still here — in the pistachios, in the sheep's butter, in the craft, and in the name of a family that never forgot where it came from.
       </p>`,
     },
     related: ["art-of-baklava","cold-baklava","kadayif-guide"],
