@@ -44,23 +44,23 @@ export const PRODUCT_CONTENT: Record<string, ProductContent> = {
     heroSubItalic: { tr: `Gaziantep'in en iyisi — İstanbul'da yapılır`, en: `Gaziantep's finest — made in Istanbul` },
     heroSub: { tr: `El yapımı. Kırk kat el açması yufka. Taş öğütme Gaziantep fıstığı.
 
-Sade koyun yağı. Kestirme yok. Taviz yok.`, en: `Handcrafted. Forty layers of hand-stretched dough. Stone-ground pistachios from Gaziantep.
+Sade yağ. Kestirme yok. Taviz yok.`, en: `Handcrafted. Forty layers of hand-stretched dough. Stone-ground pistachios from Gaziantep.
 
-Pure sheep's ghee. No shortcuts. No compromises.` },
+Pure ghee. No shortcuts. No compromises.` },
     longDesc: { tr: `İmza fıstıklı baklavamız, Gaziantep kökenli üç kuşaklık bir tarifle yapılmaktadır.
 El açması kırk yufka katı, taş öğütme yeşil Gaziantep fıstığıyla doldurulur ve
 bitkisel yağ değil, saf sade yağla birbirine bağlanır. Hafif, berrak bir şerbetle
 tamamlanan her dilim; çıtırlık, zenginlik ve ölçülü bir tatlılığın mükemmel
 dengesini sunar.`, en: `Our signature pistachio baklava is made using a three-generation recipe from Gaziantep.
 Forty tissue-thin layers of hand-stretched dough are filled with stone-ground green
-pistachios and bound together with pure clarified sheep's butter — never vegetable oil.
+pistachios and bound together with pure ghee — never vegetable oil.
 Finished with a light, clear sugar syrup, each piece delivers a perfect balance of
 crunch, richness and restrained sweetness.` },
-    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade koyun yağı`, `🫙 Her gün taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade yağ`, `🫙 Her gün taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Köken`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, Gaziantep tarifi`, en: `Made in Istanbul, Gaziantep recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş öğütme Gaziantep (Antep) fıstığı`, en: `Stone-ground Gaziantep (Antep) pistachios` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ kullanılmaz`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ kullanılmaz`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Yufka katı`, en: `Dough layers` }, val: { tr: `Tepsi başına 40 kat el açması yufka`, en: `40 hand-stretched layers per tray` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 3 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `3 days at room temp · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Yurt içi kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -68,18 +68,18 @@ crunch, richness and restrained sweetness.` },
     ],
     ingredients: [
       { name: { tr: `Yufka hamuru`, en: `Yufka dough` }, detail: { tr: `Buğday unu, su, tuz, yumurta akı, açma için az miktarda nişasta`, en: `Wheat flour, water, salt, egg whites, trace of starch for dusting` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, ilave yağ kullanılmaz`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ kullanılmaz`, en: `100% ghee, no added oils` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş öğütme, erken hasat Antep fıstığı (Pistacia vera), tuzsuz ve kavurmasız`, en: `Stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted and unroasted` } },
       { name: { tr: `Şeker şerbeti`, en: `Sugar syrup` }, detail: { tr: `Türkiye'de üretilen yerel pancar şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
       { name: { tr: `Fıstık serpmesi`, en: `Pistachio topping` }, detail: { tr: `Pişirme sonrası üzerine serpilen ek ince öğütülmüş Gaziantep fıstığı`, en: `Additional finely ground Gaziantep pistachios applied after baking` } },
     ],
     ingredientsNote: { tr: `Kaynak notu: Hiçbir Saytad ürününde yapay aroma, renklendirici veya
 koruyucu madde kullanılmaz. Fıstıklar her sezon doğrudan Gaziantep'ten taze temin edilir.
-Sade koyun yağı sertifikalı süt tedarikçilerinden alınır. Tüm bileşenler izlenebilir yapıdadır.`, en: `Note on sourcing: No artificial flavourings, colourings or
+Sade yağ sertifikalı süt tedarikçilerinden alınır. Tüm bileşenler izlenebilir yapıdadır.`, en: `Note on sourcing: No artificial flavourings, colourings or
 preservatives are used in any Saytad product. Pistachios are sourced fresh each
-season directly from Gaziantep. Our sheep's ghee is sourced from certified dairy suppliers.
+season directly from Gaziantep. Our ghee is sourced from certified dairy suppliers.
 All ingredients are traceable.` },
-    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Sülfit yok`, `✓ Yapay katkı yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No sulphites`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfaklarında ceviz, fındık ve diğer
 sert kabuklu yemişler içeren ürünler de üretilmektedir. Üretim süreçleri arasında titiz
@@ -103,11 +103,11 @@ variety that defines the flavour of authentic Antep baklava. Their vibrant green
 and intensely nutty, slightly resinous taste cannot be replicated by any other pistachio
 in the world. We grind them ourselves to preserve freshness and control the exact texture
 of each layer.` } },
-      { icon: `🧈`, title: { tr: `Sade Koyun Yağı`, en: `Pure Sheep's Ghee` }, desc: { tr: `Her baklavamız yalnızca saf sade koyun yağı ile yapılır — margarin ya da bitkisel yağ
+      { icon: `🧈`, title: { tr: `Sade Yağ`, en: `Pure Ghee` }, desc: { tr: `Her baklavamız yalnızca saf sade yağ ile yapılır — margarin ya da bitkisel yağ
 kesinlikle kullanılmaz. Sade yağ, hamura karakteristik altın rengini, katlar arasındaki
 narin çıtırlığı ve fıstık aromasını tüm yapıya taşıyan derinliği kazandırır. Daha pahalı
 ve daha yavaş işlenen bir yağdır. Kullanmamızın nedeni basit: yerini tutabilecek başka bir
-şey yok.`, en: `Every tray of our baklava is made exclusively with pure clarified sheep's butter — never
+şey yok.`, en: `Every tray of our baklava is made exclusively with pure ghee — never
 margarine, never vegetable shortening. Ghee gives the dough its characteristic golden
 sheen, creates the delicate shattering crunch between layers, and carries the pistachio
 aroma throughout. It is a more expensive fat, and a slower one to work with. We use it
@@ -178,16 +178,15 @@ sonuncusuna dek duyulur biçimde çıtır tutan daha hafif, azaltılmış bir ş
 Yumuşaklık yerine çıtırlığı, tatlılık yerine fıstık yoğunluğunu önde tutan bu baklava;
 ne istediğini tam bilen müşteriler için yapılmıştır. Daha hafif, daha yoğun lezzetli.
 Bu ürün tamamen şerbetli olarak hazırlanır.`, en: `Our Pistachio Dry Baklava strips the classic recipe back to its essence. The same
-stone-ground Gaziantep pistachios, the same pure sheep's ghee, the same 40
+stone-ground Gaziantep pistachios, the same pure ghee, the same 40
 hand-stretched layers — but with a lighter, reduced syrup that lets each sheet stay
 audibly crisp from the first bite to the last. This is baklava for those who prize
-snap over softness; those who want the full intensity of pistachio and clarified sheep's
-butter without the sweetness taking over. Lighter to eat, bolder in flavour.` },
-    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade koyun yağı`, `🫙 Her gün taze`, `💧 Hafif şerbet`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `💧 Light syrup`] },
+snap over softness; those who want the full intensity of pistachio and ghee without the sweetness taking over. Lighter to eat, bolder in flavour.` },
+    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade yağ`, `🫙 Her gün taze`, `💧 Hafif şerbet`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `💧 Light syrup`] },
     meta: [
       { key: { tr: `Köken`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, Gaziantep tarifi`, en: `Made in Istanbul, Gaziantep recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş öğütme Gaziantep (Antep) fıstığı`, en: `Stone-ground Gaziantep (Antep) pistachios` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ kullanılmaz`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ kullanılmaz`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Şerbet`, en: `Syrup` }, val: { tr: `Azaltılmış — klasik baklavamızdan yaklaşık %30 daha az`, en: `Reduced — approximately 30% less than our classic baklava` } },
       { key: { tr: `Yufka katı`, en: `Dough layers` }, val: { tr: `Tepsi başına 40 kat el açması yufka`, en: `40 hand-stretched layers per tray` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 3 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `3 days at room temperature · Do not refrigerate (the starch goes stale faster in the cold)` } },
@@ -196,17 +195,17 @@ butter without the sweetness taking over. Lighter to eat, bolder in flavour.` },
     ],
     ingredients: [
       { name: { tr: `Yufka hamuru`, en: `Yufka dough` }, detail: { tr: `Buğday unu, su, tuz, yumurta akı, açma için az miktarda nişasta`, en: `Wheat flour, water, salt, egg whites, trace of starch for dusting` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, ilave yağ kullanılmaz`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ kullanılmaz`, en: `100% ghee, no added oils` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş öğütme, erken hasat Antep fıstığı (Pistacia vera), tuzsuz ve kavurmasız`, en: `Stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted and unroasted` } },
       { name: { tr: `Hafif şeker şerbeti`, en: `Light sugar syrup` }, detail: { tr: `Yerel pancar şekeri, su, birkaç damla limon suyu — kuru doku için miktarı bilinçli olarak azaltılmış`, en: `Local beet sugar, water, a few drops of lemon juice — quantity intentionally reduced for dry texture` } },
       { name: { tr: `Fıstık serpmesi`, en: `Pistachio topping` }, detail: { tr: `Pişirme sonrası üzerine serpilen ek ince öğütülmüş Gaziantep fıstığı`, en: `Additional finely ground Gaziantep pistachios applied after baking` } },
     ],
     ingredientsNote: { tr: `Kaynak notu: Hiçbir Saytad ürününde yapay aroma, renklendirici veya
 koruyucu madde kullanılmaz. Fıstıklar her sezon doğrudan Gaziantep'ten taze temin edilir.
-Sade koyun yağı sertifikalı süt tedarikçilerinden alınır.`, en: `Note on sourcing: No artificial flavourings, colourings or
+Sade yağ sertifikalı süt tedarikçilerinden alınır.`, en: `Note on sourcing: No artificial flavourings, colourings or
 preservatives are used in any Saytad product. Pistachios are sourced fresh each
-season directly from Gaziantep. Our sheep's ghee is sourced from certified dairy suppliers.` },
-    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+season directly from Gaziantep. Our ghee is sourced from certified dairy suppliers.` },
+    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Sülfit yok`, `✓ Yapay katkı yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No sulphites`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfaklarında ceviz, fındık ve diğer
 sert kabuklu yemişler içeren ürünler de üretilmektedir. Üretim süreçleri arasında titiz
@@ -306,11 +305,11 @@ stone-ground Gaziantep pistachios, then baked until deeply golden. The cream soa
 into the layers from within during baking, creating a silky, yielding centre that
 contrasts beautifully with the crisp, caramelised exterior. Rich without being heavy.
 Indulgent without being cloying. This has been our most requested item for decades.` },
-    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade koyun yağı`, `🫙 Her gün taze`, `🥛 Taze kaymak`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `🥛 Fresh clotted cream`] },
+    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade yağ`, `🫙 Her gün taze`, `🥛 Taze kaymak`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `🥛 Fresh clotted cream`] },
     meta: [
       { key: { tr: `Köken`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, Gaziantep geleneği`, en: `Made in Istanbul, Gaziantep tradition` } },
       { key: { tr: `Dolgu`, en: `Filling` }, val: { tr: `Taze kaymak ve Gaziantep fıstığı`, en: `Fresh clotted cream (kaymak) and Gaziantep pistachios` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ kullanılmaz`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ kullanılmaz`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Şekil`, en: `Shape` }, val: { tr: `El katlama üçgen`, en: `Hand-folded triangle` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 24 saat (kaymak dolgu) · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `24 hours at room temperature (cream filling) · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Yurt içi kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -318,7 +317,7 @@ Indulgent without being cloying. This has been our most requested item for decad
     ],
     ingredients: [
       { name: { tr: `Yufka hamuru`, en: `Yufka dough` }, detail: { tr: `Buğday unu, su, tuz, yumurta akı, açma için az miktarda nişasta`, en: `Wheat flour, water, salt, egg whites, trace of starch for dusting` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, ilave yağ kullanılmaz`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ kullanılmaz`, en: `100% ghee, no added oils` } },
       { name: { tr: `Taze kaymak`, en: `Fresh clotted cream (kaymak)` }, detail: { tr: `Tam yağlı Türk sütünden elde edilen kalın krema — katkısız, her gün taze temin edilir`, en: `Full-fat Turkish milk cream, skimmed and thickened — no stabilisers or additives, sourced fresh daily` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş öğütme, erken hasat Antep fıstığı (Pistacia vera), tuzsuz ve kavurmasız`, en: `Stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted and unroasted` } },
       { name: { tr: `Şeker şerbeti`, en: `Sugar syrup` }, detail: { tr: `Yerel pancar şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar, water, a few drops of lemon juice to prevent crystallisation` } },
@@ -329,7 +328,7 @@ koruyucu madde kullanılmaz. Taze kaymak yerel Türk süt tedarikçilerinden her
 temin edilir. Fıstıklar her sezon doğrudan Gaziantep'ten alınır.`, en: `Note on sourcing: No artificial flavourings, colourings or
 preservatives are used in any Saytad product. Fresh clotted cream is sourced daily
 from local Turkish dairy suppliers. Pistachios arrive directly from Gaziantep each season.` },
-    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade koyun yağı ve kaymak)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter & clotted cream)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade yağ ve kaymak)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee & clotted cream)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Sülfit yok`, `✓ Yapay katkı yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No sulphites`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfaklarında ceviz, fındık ve diğer
 sert kabuklu yemişler içeren ürünler de üretilmektedir. Üretim süreçleri arasında titiz
@@ -415,9 +414,9 @@ Corporate and bulk orders welcome — contact us to discuss your needs.` },
     heroSubItalic: { tr: `Gaziantep'in en ikonik formu`, en: `The most iconic shape in Gaziantep` },
     heroSub: { tr: `El yapımı. El kesimi kama şekilli yufka. Taş öğütme Gaziantep fıstığı.
 
-Sade koyun yağı. Hafif şerbet. Hiçbir kestirme yok.`, en: `Handcrafted. Hand-cut wedge-shaped phyllo. Stone-ground Gaziantep pistachios.
+Sade yağ. Hafif şerbet. Hiçbir kestirme yok.`, en: `Handcrafted. Hand-cut wedge-shaped phyllo. Stone-ground Gaziantep pistachios.
 
-Pure sheep's ghee. Light syrup. Nothing hidden.` },
+Pure ghee. Light syrup. Nothing hidden.` },
     longDesc: { tr: `Havuç dilim, Gaziantep baklavasının en tanınan formudur — bir ucu geniş, diğeri sivri
 kama şekli. El açması yufka katları bol Gaziantep fıstığıyla doldurulur ve saf sade yağda
 derin altın rengine kadar pişirilir. Hafif berrak şerbetle tamamlanan her dilim; çıtır,
@@ -426,11 +425,11 @@ Bu ürün tamamen fıstıklı olarak hazırlanır.`, en: `The carrot slice is th
 at one end, pointed at the other. Layers of hand-stretched phyllo are filled with generous
 Gaziantep pistachios and baked in pure ghee until deeply golden. Finished with a light clear
 syrup, every piece delivers crisp, layered perfection with bold pistachio flavour.` },
-    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade koyun yağı`, `🫙 Her gün taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade yağ`, `🫙 Her gün taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Köken`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, Gaziantep tarifi`, en: `Made in Istanbul, Gaziantep recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş öğütme Gaziantep (Antep) fıstığı`, en: `Stone-ground Gaziantep (Antep) pistachios` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ kullanılmaz`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ kullanılmaz`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Kesim şekli`, en: `Shape` }, val: { tr: `El kesimi kama (havuç dilim) — Gaziantep geleneğinin en geniş kesimi`, en: `Hand-cut wedge (havuç dilim) — widest cut in Gaziantep tradition` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 3 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `3 days at room temp · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Yurt içi kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -438,18 +437,18 @@ syrup, every piece delivers crisp, layered perfection with bold pistachio flavou
     ],
     ingredients: [
       { name: { tr: `Yufka hamuru`, en: `Yufka dough` }, detail: { tr: `Buğday unu, su, tuz, yumurta akı, açma için nişasta izi`, en: `Wheat flour, water, salt, egg whites, trace of starch for dusting` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, ilave yağ yok`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ yok`, en: `100% ghee, no added oils` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş öğütme, erken hasat Antep fıstığı (Pistacia vera), tuzsuz ve kavrulmamış`, en: `Stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted and unroasted` } },
       { name: { tr: `Şeker şerbeti`, en: `Sugar syrup` }, detail: { tr: `Türkiye üretimi yerel pancar şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
       { name: { tr: `Fıstık serpme`, en: `Pistachio topping` }, detail: { tr: `Pişirme sonrası eklenen ince öğütülmüş Gaziantep fıstığı`, en: `Additional finely ground Gaziantep pistachios applied after baking` } },
     ],
     ingredientsNote: { tr: `Kaynak notu: Saytad ürünlerinde yapay aroma, renk maddesi veya
 koruyucu kullanılmaz. Fıstıklar her sezon doğrudan Gaziantep'ten temin edilir.
-Sade koyun yağı sertifikalı süt tedarikçilerinden alınır. Tüm bileşenler izlenebilirdir.`, en: `Note on sourcing: No artificial flavourings, colourings or
+Sade yağ sertifikalı süt tedarikçilerinden alınır. Tüm bileşenler izlenebilirdir.`, en: `Note on sourcing: No artificial flavourings, colourings or
 preservatives are used in any Saytad product. Pistachios are sourced fresh each
-season directly from Gaziantep. Our sheep's ghee is sourced from certified dairy suppliers.
+season directly from Gaziantep. Our ghee is sourced from certified dairy suppliers.
 All ingredients are traceable.` },
-    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Sülfit yok`, `✓ Yapay katkı maddesi yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No sulphites`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfakları ceviz, fındık ve diğer sert
 kabuklu meyveleri içeren ürünler de üretmektedir. Üretim süreçleri arasında sıkı temizlik
@@ -473,7 +472,7 @@ nutty taste cannot be replicated by any other pistachio in the world.` } },
 olacağı biçimde tasarlanmış bir kesim tekniği.`, en: `Each tray is hand-cut into the carrot slice's signature tapered wedge before baking —
 a shape designed centuries ago to maximise filling in every piece while keeping it
 perfectly easy to serve and eat.` } },
-      { icon: `🧈`, title: { tr: `Sade Koyun Yağı`, en: `Pure Sheep's Ghee` }, desc: { tr: `Her tepsi yalnızca saf sade koyun yağı ile yapılır — asla margarin, asla bitkisel
+      { icon: `🧈`, title: { tr: `Sade Yağ`, en: `Pure Ghee` }, desc: { tr: `Her tepsi yalnızca saf sade yağ ile yapılır — asla margarin, asla bitkisel
 yağ. Sade yağ, yufkaya altın rengini, katlar arasındaki narin çıtırlığı ve fıstık
 aromasını tüm ürüne yayan karakteristik dokuyu kazandırır.`, en: `Every tray is made exclusively with pure clarified ghee — never margarine, never
 vegetable shortening. Ghee gives the phyllo its characteristic golden sheen, its
@@ -523,9 +522,9 @@ Corporate and bulk orders welcome — contact us to discuss your needs.` },
     heroSubItalic: { tr: `İnce sarılmış, bol fıstıklı`, en: `Rolled thin, packed thick with pistachio` },
     heroSub: { tr: `El yapımı. Elle sarılmış yufka ruloları. Taş öğütme Gaziantep fıstığı.
 
-Sade koyun yağı. İlk ısırmada kırılan çıtırlık. Özüne kadar zengin.`, en: `Handcrafted. Hand-rolled phyllo cylinders. Stone-ground Gaziantep pistachios.
+Sade yağ. İlk ısırmada kırılan çıtırlık. Özüne kadar zengin.`, en: `Handcrafted. Hand-rolled phyllo cylinders. Stone-ground Gaziantep pistachios.
 
-Pure sheep's ghee. A shattering crunch. Rich to the core.` },
+Pure ghee. A shattering crunch. Rich to the core.` },
     longDesc: { tr: `Fıstıklı Dolama — Gaziantep'te dolama ya da sarma olarak da bilinir — tekniğin bolluğa
 kavuştuğu noktadır. Ultra ince yufka, taş öğütme Gaziantep fıstığının etrafına sıkıca
 sarılır, ardından saf sade yağda pişirilir; dışı ilk ısırmada kırılacak şekilde çıtırır,
@@ -534,11 +533,11 @@ technique meets abundance. Ultra-thin phyllo sheets are rolled tightly around a 
 core of stone-ground Gaziantep pistachio, then baked in pure ghee until the outside
 shatters at the first bite while the interior remains richly nutty and satisfying.
 Each roll is shaped entirely by hand.` },
-    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade koyun yağı`, `🫙 Her gün taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade yağ`, `🫙 Her gün taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Köken`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, Gaziantep tarifi`, en: `Made in Istanbul, Gaziantep recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş öğütme Gaziantep (Antep) fıstığı`, en: `Stone-ground Gaziantep (Antep) pistachios` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ kullanılmaz`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ kullanılmaz`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Form`, en: `Form` }, val: { tr: `Elle sarılmış silindir (dolama / sarma) — her parça tek tek şekillendirilir`, en: `Hand-rolled cylinder (dolama / sarma) — each piece shaped individually` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 3 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `3 days at room temp · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Yurt içi kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -546,12 +545,12 @@ Each roll is shaped entirely by hand.` },
     ],
     ingredients: [
       { name: { tr: `Yufka hamuru`, en: `Yufka dough` }, detail: { tr: `Buğday unu, su, tuz, yumurta akı, açma için nişasta izi`, en: `Wheat flour, water, salt, egg whites, trace of starch for dusting` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, ilave yağ yok`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ yok`, en: `100% ghee, no added oils` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş öğütme, erken hasat Antep fıstığı (Pistacia vera), tuzsuz ve kavrulmamış`, en: `Stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted and unroasted` } },
       { name: { tr: `Şeker şerbeti`, en: `Sugar syrup` }, detail: { tr: `Türkiye üretimi yerel pancar şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
     ],
     ingredientsNote: { tr: `Kaynak notu: Saytad ürünlerinde yapay aroma, renk maddesi veya koruyucu kullanılmaz. Fıstıklar her sezon doğrudan Gaziantep'ten temin edilir. Tüm bileşenler izlenebilirdir.`, en: `Note on sourcing: No artificial flavourings, colourings or preservatives are used in any Saytad product. Pistachios are sourced fresh each season directly from Gaziantep. All ingredients are traceable.` },
-    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Sülfit yok`, `✓ Yapay katkı maddesi yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No sulphites`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfakları ceviz, fındık ve diğer sert kabuklu meyveleri içeren ürünler de üretmektedir. Mutfaklarımız alerjen-serbest sertifikalı tesisler değildir.`, en: `Cross-contamination advisory: Saytad kitchens also produce products containing walnuts, hazelnuts and other tree nuts. While we maintain strict cleaning protocols between production runs, our kitchens are not certified allergen-free facilities.` },
     featuresEyebrow: { tr: `Neden Farklı Tatlar`, en: `Why It Tastes Different` },
@@ -605,9 +604,9 @@ Corporate and bulk orders welcome — contact us to discuss your needs.` },
     heroSubItalic: { tr: `Formu kadar özgün bir tat`, en: `A shape as distinctive as its flavour` },
     heroSub: { tr: `El yapımı midye şekilli yufka. Taş öğütme Gaziantep fıstığı.
 
-Sade koyun yağı. Güçlü aroma. Zarif sunum.`, en: `Handcrafted. Hand-pressed mussel-shaped phyllo. Stone-ground Gaziantep pistachios.
+Sade yağ. Güçlü aroma. Zarif sunum.`, en: `Handcrafted. Hand-pressed mussel-shaped phyllo. Stone-ground Gaziantep pistachios.
 
-Pure sheep's ghee. Bold flavour. Elegant presentation.` },
+Pure ghee. Bold flavour. Elegant presentation.` },
     longDesc: { tr: `Fıstıklı Midye, çağrıştırıcı adını zarif kavisli şeklinden alır — bir midye kabuğunu
 andıran bu form. El açması yufka katları bu özgün biçimde katlanır ve preslenir, ardından
 bol Gaziantep fıstığıyla doldurulup saf sade yağda derin altın rengine kadar pişirilir.
@@ -617,11 +616,11 @@ the shell of a mussel. Layers of hand-stretched phyllo are folded and pressed in
 distinctive form, then filled generously with Gaziantep pistachios and baked in pure
 ghee until deep golden. The result is classic baklava flavour in a visually dramatic
 form — a favourite for gift trays and special occasions.` },
-    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade koyun yağı`, `🫙 Her gün taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Katkı maddesi yok`, `🧈 Sade yağ`, `🫙 Her gün taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Köken`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, Gaziantep tarifi`, en: `Made in Istanbul, Gaziantep recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş öğütme Gaziantep (Antep) fıstığı`, en: `Stone-ground Gaziantep (Antep) pistachios` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ kullanılmaz`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ kullanılmaz`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Form`, en: `Form` }, val: { tr: `El yapımı midye şekli — her parça tek tek şekillendirilir`, en: `Hand-pressed mussel shape (midye) — each piece individually formed` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 3 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `3 days at room temp · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Yurt içi kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -629,12 +628,12 @@ form — a favourite for gift trays and special occasions.` },
     ],
     ingredients: [
       { name: { tr: `Yufka hamuru`, en: `Yufka dough` }, detail: { tr: `Buğday unu, su, tuz, yumurta akı, açma için nişasta izi`, en: `Wheat flour, water, salt, egg whites, trace of starch for dusting` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, ilave yağ yok`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ yok`, en: `100% ghee, no added oils` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş öğütme, erken hasat Antep fıstığı (Pistacia vera), tuzsuz ve kavrulmamış`, en: `Stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted and unroasted` } },
       { name: { tr: `Şeker şerbeti`, en: `Sugar syrup` }, detail: { tr: `Türkiye üretimi yerel pancar şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
     ],
     ingredientsNote: { tr: `Kaynak notu: Saytad ürünlerinde yapay aroma, renk maddesi veya koruyucu kullanılmaz. Fıstıklar her sezon doğrudan Gaziantep'ten temin edilir. Tüm bileşenler izlenebilirdir.`, en: `Note on sourcing: No artificial flavourings, colourings or preservatives are used in any Saytad product. Pistachios are sourced fresh each season directly from Gaziantep. All ingredients are traceable.` },
-    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Sülfit yok`, `✓ Yapay katkı maddesi yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No sulphites`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfakları ceviz, fındık ve diğer sert kabuklu meyveleri içeren ürünler de üretmektedir. Mutfaklarımız alerjen-serbest sertifikalı tesisler değildir.`, en: `Cross-contamination advisory: Saytad kitchens also produce products containing walnuts, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities. Customers with severe nut allergies should take this into account.` },
     featuresEyebrow: { tr: `Neden Öne Çıkar`, en: `Why It Stands Out` },
@@ -685,9 +684,9 @@ Corporate and bulk orders welcome — contact us to discuss your needs.` },
   "special-square-pistachio": {
     heroTag: { tr: `İmza Koleksiyonu`, en: `Signature Collection` },
     heroSubItalic: { tr: `Her kesimde bereket`, en: `Abundance in every cut` },
-    heroSub: { tr: `El yapımı. Klasik kare form — ama daha bol fıstıkla. Sade koyun yağı,
+    heroSub: { tr: `El yapımı. Klasik kare form — ama daha bol fıstıkla. Sade yağ,
 
-Gaziantep tarifinin eşsiz derinliğiyle buluşuyor.`, en: `The classic square form — elevated. Extra pistachio, pure sheep's ghee,
+Gaziantep tarifinin eşsiz derinliğiyle buluşuyor.`, en: `The classic square form — elevated. Extra pistachio, pure ghee,
 
 and the unmistakable depth of a Gaziantep recipe.` },
     longDesc: { tr: `Özel Kare, geleneği cömertlikle buluşturduğumuz ürünümüzdür. Gaziantep baklavasının
@@ -701,11 +700,11 @@ proportion of stone-ground pistachios than a standard cut, baked in pure ghee un
 deep golden, and finished with our light, balanced syrup. The result is a richer,
 greener, more intensely pistachio-forward piece of baklava that has earned its place
 as a favourite in our premium gift trays.` },
-    badges: { tr: [`🌿 Katkısız`, `🧈 Sade koyun yağı`, `🫙 Günlük taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Katkısız`, `🧈 Sade yağ`, `🫙 Günlük taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Menşei`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, Gaziantep tarifine göre`, en: `Made in Istanbul, Gaziantep recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş değirmende öğütülmüş, bol miktarda Gaziantep (Antep) fıstığı`, en: `Extra-generous stone-ground Gaziantep (Antep) pistachios` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ kullanılmaz`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ kullanılmaz`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Form`, en: `Form` }, val: { tr: `Kare kesim — yüksek fıstık oranıyla klasik Gaziantep sunumu`, en: `Square cut — classic Gaziantep presentation with elevated pistachio ratio` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 3 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `3 days at room temp · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Türkiye geneli kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -713,12 +712,12 @@ as a favourite in our premium gift trays.` },
     ],
     ingredients: [
       { name: { tr: `Yufka hamuru`, en: `Yufka dough` }, detail: { tr: `Buğday unu, su, tuz, yumurta akı, açma için az miktarda nişasta`, en: `Wheat flour, water, salt, egg whites, trace of starch for dusting` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, ilave yağ yok`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ yok`, en: `100% ghee, no added oils` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Bol miktarda taş değirmende öğütülmüş, erken hasat Antep fıstığı (Pistacia vera), tuzsuz ve kavurmasız`, en: `Extra portion of stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted and unroasted` } },
       { name: { tr: `Şeker şurubu`, en: `Sugar syrup` }, detail: { tr: `Türkiye'de üretilen yerel pancar şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
     ],
     ingredientsNote: { tr: `Tedarik notu: Saytad ürünlerinin hiçbirinde yapay aroma, renklendirici veya koruyucu kullanılmaz. Fıstıklar her sezon doğrudan Gaziantep'ten temin edilir. Tüm bileşenler izlenebilirdir.`, en: `Note on sourcing: No artificial flavourings, colourings or preservatives are used in any Saytad product. Pistachios are sourced fresh each season directly from Gaziantep. All ingredients are traceable.` },
-    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Sülfit yok`, `✓ Yapay katkı yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No sulphites`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfaklarında ceviz, fındık ve diğer sert kabuklu yemişler içeren ürünler de üretilmektedir. Mutfaklarımız sertifikalı alerjen-free tesisler değildir. Ağır fındık alerjisi olan müşterilerimiz bu durumu göz önünde bulundurmalıdır.`, en: `Cross-contamination advisory: Saytad kitchens also produce products containing walnuts, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities. Customers with severe nut allergies should take this into account.` },
     featuresEyebrow: { tr: `Neden Özel?`, en: `Why It's Special` },
@@ -730,9 +729,9 @@ as a favourite in our premium gift trays.` },
 yoğun fıstık aroması.`, en: `Where a standard square baklava uses a measured pistachio portion, our Special Square
 goes further — more filling, greener colour, and a bolder pistachio flavour that is
 immediately apparent from the first bite.` } },
-      { icon: `🧈`, title: { tr: `Her Katta Sade Koyun Yağı`, en: `Pure Sheep's Ghee, Every Layer` }, desc: { tr: `Her yufka yaprağı %100 arıtılmış koyun tereyağıyla fırçalanır — hiçbir karışım,
+      { icon: `🧈`, title: { tr: `Her Katta Sade Yağ`, en: `Pure Ghee, Every Layer` }, desc: { tr: `Her yufka yaprağı %100 sade yağla fırçalanır — hiçbir karışım,
 hiçbir kısayol. Sonuç; bitkisel yağ alternatifleriyle elde edilemeyen bir lezzet
-zenginliği ve uzun süren bir gevreklik.`, en: `Every sheet of phyllo is brushed with 100% pure clarified sheep's butter — no blends, no
+zenginliği ve uzun süren bir gevreklik.`, en: `Every sheet of phyllo is brushed with 100% pure ghee — no blends, no
 shortcuts. The result is a richness of flavour that vegetable oil alternatives simply
 cannot replicate, and a crispness that endures.` } },
       { icon: `🏆`, title: { tr: `Prestijli Hediye Seçeneği`, en: `Premium Gift Choice` }, desc: { tr: `Özel Kare, en çok tercih edilen hediye kutularımızın vazgeçilmez ürünüdür. Cömert
@@ -752,7 +751,7 @@ kazandırır.`, `Süreç, el açması yufka hamurumuyla başlar — her yaprak m
 açtığı şekilde inceltilir; bu düzensiz doku şerbeti güzel tutar. Kat kat yufka, saf
 sadeyağ ve bol fıstık dolgusu birlikte dizilerek kontrollü bir sıcaklıkta, her yerde
 eşit derin altın rengi elde edilene kadar yavaşça pişirilir.`, `Pişirmenin ardından hafif şerbetimiz sıcak baklavanın üzerine dökülür; her katmana
-işler ama pastayı ağırlaştırmaz. Tatlılık, sade koyun yağı zenginliği ve fıstık aroması
+işler ama pastayı ağırlaştırmaz. Tatlılık, sade yağ zenginliği ve fıstık aroması
 arasındaki denge, her partide koruduğumuz şeydir — ve Özel Kareyi adımızı koymaktan
 gurur duyduğumuz bir ürün yapan şeydir.`], en: [`The square-cut baklava is the most recognised form in the Gaziantep tradition — a clean,
 generous piece that showcases the layers of phyllo and the filling within. At Saytad,
@@ -764,7 +763,7 @@ beautifully. Layers of dough are interleaved with pure ghee and the extra pistac
 filling, then baked slowly at a controlled temperature until a deep, even golden colour
 is achieved throughout.`, `After baking, our light syrup is poured over the hot baklava, allowing it to penetrate
 every layer without pooling or making the pastry heavy. The balance between sweetness,
-sheep's butter richness, and pistachio flavour is what we protect in every batch — and what
+ghee richness, and pistachio flavour is what we protect in every batch — and what
 makes the Special Square a product we are proud to put our name on.`] },
     storage: [
       { icon: `🌡️`, title: { tr: `Oda Sıcaklığı`, en: `Room Temperature` }, val: { tr: `3 Gün`, en: `3 Days` }, note: { tr: `Serin, kuru ve güneş almayan bir yerde saklayın`, en: `Store in a cool, dry place away from direct sunlight` } },
@@ -799,12 +798,12 @@ with fresh kaymak (Turkish clotted cream), creating a combination that is simult
 rich and delicate. The kaymak melts into the warm pastry to produce a silky interior that
 contrasts beautifully with the crisp, golden outer layers. A product for those who want
 something genuinely special.` },
-    badges: { tr: [`🌿 Katkısız`, `🧈 Sade koyun yağı`, `🥛 Taze kaymak`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🥛 Fresh kaymak`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Katkısız`, `🧈 Sade yağ`, `🥛 Taze kaymak`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🥛 Fresh kaymak`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Menşei`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, Gaziantep tarifine göre`, en: `Made in Istanbul, Gaziantep recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş değirmende öğütülmüş Gaziantep (Antep) fıstığı`, en: `Stone-ground Gaziantep (Antep) pistachios` } },
       { key: { tr: `Kaymak`, en: `Cream` }, val: { tr: `Günlük taze Türk kaymağı — her gün eklenir, katkısız`, en: `Fresh Turkish kaymak (clotted cream) — added fresh daily` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ kullanılmaz`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ kullanılmaz`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Form`, en: `Form` }, val: { tr: `El yapımı üçgen (şöbiyet) — fıstık ve kaymak dolgulu`, en: `Hand-folded triangle (şöbiyet) — filled with pistachio and clotted cream` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 24 saat (taze kaymak içerir) · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `24 hours at room temp (contains fresh cream) · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Türkiye geneli kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -812,13 +811,13 @@ something genuinely special.` },
     ],
     ingredients: [
       { name: { tr: `Yufka hamuru`, en: `Yufka dough` }, detail: { tr: `Buğday unu, su, tuz, yumurta akı, açma için az miktarda nişasta`, en: `Wheat flour, water, salt, egg whites, trace of starch for dusting` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, ilave yağ yok`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ yok`, en: `100% ghee, no added oils` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş değirmende öğütülmüş, erken hasat Antep fıstığı (Pistacia vera), tuzsuz ve kavurmasız`, en: `Stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted and unroasted` } },
       { name: { tr: `Kaymak`, en: `Kaymak (clotted cream)` }, detail: { tr: `Günlük taze Türk kaymağı — tam yağlı süt ürünü, katkı maddesi yok`, en: `Fresh Turkish clotted cream — added daily, full-fat dairy, no preservatives` } },
       { name: { tr: `Şeker şurubu`, en: `Sugar syrup` }, detail: { tr: `Türkiye'de üretilen yerel pancar şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
     ],
     ingredientsNote: { tr: `Tedarik notu: Yapay aroma, renklendirici veya koruyucu kullanılmaz. Taze kaymak her gün temin edilip eklenir. Taze kaymak içeriği nedeniyle raf ömrü diğer ürünlerden kısadır — oda sıcaklığında 24 saat içinde tüketilmelidir. Buzdolabında saklamayın; hamurdaki nişasta soğukta daha hızlı bayatlar.`, en: `Note on sourcing: No artificial flavourings, colourings or preservatives are used. Fresh kaymak is sourced and added daily. Due to the fresh cream content, shelf life is shorter than other products — consume within 24 hours at room temperature. Do not refrigerate; the starch in the pastry goes stale faster in the cold.` },
-    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade koyun yağı & kaymak)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter & kaymak)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade yağ & kaymak)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee & kaymak)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Sülfit yok`, `✓ Yapay katkı yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No sulphites`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfaklarında ceviz, fındık ve diğer sert kabuklu yemişler içeren ürünler de üretilmektedir. Mutfaklarımız sertifikalı alerjen-free tesisler değildir. Ağır fındık veya süt alerjisi olan müşterilerimiz bu durumu göz önünde bulundurmalıdır.`, en: `Cross-contamination advisory: Saytad kitchens also produce products containing walnuts, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities. Customers with severe nut or dairy allergies should take this into account.` },
     featuresEyebrow: { tr: `Neden Büyüler?`, en: `Why It Captivates` },
@@ -886,9 +885,9 @@ Corporate and bulk orders welcome — contact us to discuss your needs.` },
     heroSubItalic: { tr: `Zengin katlarda asalet`, en: `Layers of regal richness` },
     heroSub: { tr: `Prens kesim katlar. Bol Gaziantep fıstığı dolgusu.
 
-Sade koyun yağı. Seçkin bir damak zevkine yakışır baklava.`, en: `Handcrafted. Prince-cut layers. Generous Gaziantep pistachio filling.
+Sade yağ. Seçkin bir damak zevkine yakışır baklava.`, en: `Handcrafted. Prince-cut layers. Generous Gaziantep pistachio filling.
 
-Pure sheep's ghee. A baklava fit for distinguished taste.` },
+Pure ghee. A baklava fit for distinguished taste.` },
     longDesc: { tr: `Prens Baklava, adını güvenle taşır. Klasik Gaziantep baklava geleneği üzerine kurulan
 bu prens kesim varyasyon, el açması yufka katları arasına özellikle bol fıstık dolgusu
 yerleştirir — her katman saf sadeyağla fırçalanır ve derin, eşit bir altın rengine
@@ -898,11 +897,11 @@ baklava tradition, this prince-cut variation features a particularly generous pi
 filling between layers of hand-stretched phyllo, each brushed with pure ghee and baked
 to a deep, even golden. It is a bold, rich, intensely pistachio-forward baklava — the
 choice of those who know what they want and want the best version of it.` },
-    badges: { tr: [`🌿 Katkısız`, `🧈 Sade koyun yağı`, `🫙 Günlük taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Katkısız`, `🧈 Sade yağ`, `🫙 Günlük taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Menşei`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, Gaziantep tarifine göre`, en: `Made in Istanbul, Gaziantep recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş değirmende öğütülmüş Gaziantep (Antep) fıstığı — bol dolgu`, en: `Stone-ground Gaziantep (Antep) pistachios — generous filling` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ kullanılmaz`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ kullanılmaz`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Form`, en: `Form` }, val: { tr: `Prens kesim — güçlü fıstık varlığıyla kalın, katlı dilimler`, en: `Prince cut — thick, layered pieces with bold pistachio presence` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 3 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `3 days at room temp · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Türkiye geneli kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -910,12 +909,12 @@ choice of those who know what they want and want the best version of it.` },
     ],
     ingredients: [
       { name: { tr: `Yufka hamuru`, en: `Yufka dough` }, detail: { tr: `Buğday unu, su, tuz, yumurta akı, açma için az miktarda nişasta`, en: `Wheat flour, water, salt, egg whites, trace of starch for dusting` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, ilave yağ yok`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ yok`, en: `100% ghee, no added oils` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş değirmende öğütülmüş, erken hasat Antep fıstığı (Pistacia vera), tuzsuz ve kavurmasız — bol miktar`, en: `Stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted and unroasted — generous portion` } },
       { name: { tr: `Şeker şurubu`, en: `Sugar syrup` }, detail: { tr: `Türkiye'de üretilen yerel pancar şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
     ],
     ingredientsNote: { tr: `Tedarik notu: Saytad ürünlerinin hiçbirinde yapay aroma, renklendirici veya koruyucu kullanılmaz. Fıstıklar her sezon doğrudan Gaziantep'ten temin edilir. Tüm bileşenler izlenebilirdir.`, en: `Note on sourcing: No artificial flavourings, colourings or preservatives are used in any Saytad product. Pistachios are sourced fresh each season directly from Gaziantep. All ingredients are traceable.` },
-    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurdaki yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Sülfit yok`, `✓ Yapay katkı yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No sulphites`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfaklarında ceviz, fındık ve diğer sert kabuklu yemişler içeren ürünler de üretilmektedir. Mutfaklarımız sertifikalı alerjen-free tesisler değildir. Ağır fındık alerjisi olan müşterilerimiz bu durumu göz önünde bulundurmalıdır.`, en: `Cross-contamination advisory: Saytad kitchens also produce products containing walnuts, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities. Customers with severe nut allergies should take this into account.` },
     featuresEyebrow: { tr: `Neden Öne Çıkıyor?`, en: `Why It Reigns` },
@@ -932,9 +931,9 @@ yeşil renk ve yoğun aromatik lezzet, gereği gibi yapılmış ve gereği gibi 
 bir Gaziantep baklavasının işaretidir.`, en: `Certified Gaziantep pistachios are stone-ground fresh and layered generously into
 every piece. The bold green colour and intensely aromatic flavour are the mark of
 a properly made, properly filled Gaziantep baklava.` } },
-      { icon: `🧈`, title: { tr: `Sade Koyun Yağı, Taviz Yok`, en: `Pure Sheep's Ghee, No Compromise` }, desc: { tr: `Her yufka katmanı %100 arıtılmış koyun tereyağıyla fırçalanır — bitkisel yağ
+      { icon: `🧈`, title: { tr: `Sade Yağ, Taviz Yok`, en: `Pure Ghee, No Compromise` }, desc: { tr: `Her yufka katmanı %100 sade yağla fırçalanır — bitkisel yağ
 alternatiflerinin bir türlü yakalayamadığı bir lezzet derinliği ve gevreklik
-sağlar. Bu, Saytad'da pazarlık konusu değildir.`, en: `Every layer of phyllo is brushed with 100% clarified sheep's butter — contributing a depth
+sağlar. Bu, Saytad'da pazarlık konusu değildir.`, en: `Every layer of phyllo is brushed with 100% ghee — contributing a depth
 of flavour and a level of crispness that vegetable oil alternatives simply cannot
 match. This is non-negotiable at Saytad.` } },
     ],
@@ -995,11 +994,11 @@ traditional home recipe: generous layers of phyllo, a deeply aromatic walnut fil
 spiced simply with cinnamon, and a light syrup that lets the walnut flavour carry the
 piece. Rustic, hearty, and genuinely satisfying — the kind of baklava that reminds
 people of family tables and home kitchens.` },
-    badges: { tr: [`🌿 Katkısız`, `🍯 Sade koyun yağı`, `🫙 Günlük taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🍯 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Katkısız`, `🍯 Sade yağ`, `🫙 Günlük taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🍯 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Menşei`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, geleneksel Anadolu ev tarifine göre`, en: `Made in Istanbul, traditional Anatolian home recipe` } },
       { key: { tr: `Dolgu`, en: `Filling` }, val: { tr: `İri çekilmiş taze ceviz, az miktarda tarçınla çeşnilendirilmiş`, en: `Coarsely chopped fresh walnuts with a touch of cinnamon` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `Sade koyun yağı — her yufka katına uygulanır, zenginlik ve çıtırlık sağlar`, en: `Pure sheep's ghee — applied to every layer of phyllo` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `Sade yağ — her yufka katına uygulanır, zenginlik ve çıtırlık sağlar`, en: `Pure ghee — applied to every layer of phyllo` } },
       { key: { tr: `Form`, en: `Form` }, val: { tr: `Ev usulü kare kesim — Gaziantep stilinden daha kalın ve daha rustik katlar`, en: `Square-cut home style — thicker, more rustic layers than Gaziantep-style` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 3 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `3 days at room temp · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Türkiye geneli kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -1007,13 +1006,13 @@ people of family tables and home kitchens.` },
     ],
     ingredients: [
       { name: { tr: `Yufka hamuru`, en: `Yufka dough` }, detail: { tr: `Buğday unu, su, tuz, yumurta akı, açma için az miktarda nişasta`, en: `Wheat flour, water, salt, egg whites, trace of starch for dusting` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `Her yufka katına cömertçe sürülen arıtılmış koyun tereyağı — altın rengi, zengin lezzet ve çıtırlığın kaynağı`, en: `Clarified sheep's butter applied generously to every phyllo layer — the source of the golden colour and rich flavour` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `Her yufka katına cömertçe sürülen sade yağ — altın rengi, zengin lezzet ve çıtırlığın kaynağı`, en: `Ghee applied generously to every phyllo layer — the source of the golden colour and rich flavour` } },
       { name: { tr: `Ceviz`, en: `Walnuts` }, detail: { tr: `İri çekilmiş taze ceviz (Juglans regia), tuzsuz — Türkiye kaynaklı`, en: `Fresh coarsely chopped walnuts (Juglans regia), unsalted — sourced from Turkey` } },
       { name: { tr: `Tarçın`, en: `Cinnamon` }, detail: { tr: `Ceviz dolgusuna sıcaklık ve derinlik katan az miktarda öğütülmüş tarçın`, en: `A touch of ground cinnamon in the walnut filling for warmth and depth` } },
       { name: { tr: `Şeker şurubu`, en: `Sugar syrup` }, detail: { tr: `Türkiye'de üretilen yerel pancar şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
     ],
     ingredientsNote: { tr: `Tedarik notu: Yapay aroma, renklendirici veya koruyucu kullanılmaz. Tüm bileşenler kaliteli ve bilinen kaynaklara izlenebilirdir.`, en: `Note on sourcing: No artificial flavourings, colourings or preservatives are used. All ingredients are traceable to known, quality sources.` },
-    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu yemiş (ceviz)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (walnut)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu yemiş (ceviz)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (walnut)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Yapay katkı yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfaklarında fıstık, fındık ve diğer sert kabuklu yemişler içeren ürünler de üretilmektedir. Mutfaklarımız sertifikalı alerjen-free tesisler değildir. Ağır fındık alerjisi olan müşterilerimiz bu durumu göz önünde bulundurmalıdır.`, en: `Cross-contamination advisory: Saytad kitchens also produce products containing pistachios, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities. Customers with severe nut allergies should take this into account.` },
     featuresEyebrow: { tr: `Neden Kalıcı?`, en: `Why It Endures` },
@@ -1032,9 +1031,9 @@ ailelerinin kutlamalar ve gündelik buluşmalar için yaptığı baklavadır.`, 
 more rustic presentation, and a walnut-forward flavour that speaks of tradition
 rather than refinement. It is the baklava that generations of Turkish families
 made for celebrations and everyday gatherings.` } },
-      { icon: `🍯`, title: { tr: `Sade Koyun Yağı`, en: `Pure Sheep's Ghee` }, desc: { tr: `Tüm Saytad baklavaları gibi bu ürün de sade koyun yağı ile yapılır — her yufka katına
+      { icon: `🍯`, title: { tr: `Sade Yağ`, en: `Pure Ghee` }, desc: { tr: `Tüm Saytad baklavaları gibi bu ürün de sade yağ ile yapılır — her yufka katına
 cömertçe sürülerek altın rengi, zengin lezzet ve düzgün yapılmış geleneksel bir
-baklavayı tanımlayan tatmin edici çıtırlık elde edilir.`, en: `Like all Saytad baklavas, this product is made with pure sheep's ghee (sade koyun yağı)
+baklavayı tanımlayan tatmin edici çıtırlık elde edilir.`, en: `Like all Saytad baklavas, this product is made with pure ghee (sade yağ)
 — generously applied to every phyllo layer to achieve the golden colour, rich
 flavour, and satisfying crunch that define a properly made traditional baklava.` } },
     ],
@@ -1087,9 +1086,9 @@ Corporate and bulk orders welcome — contact us to discuss your needs.` },
     heroSubItalic: { tr: `Narin görünüm, güçlü lezzet`, en: `Delicate shape, bold flavour` },
     heroSub: { tr: `El yapımı. Kendine özgü dudak formunda geleneksel bir Türk baklavası.
 
-Taze çekilmiş ceviz. Sade koyun yağı. Güçlü, tatmin edici karakter.`, en: `El yapımı. A traditional Turkish baklava with a distinctive lip form.
+Taze çekilmiş ceviz. Sade yağ. Güçlü, tatmin edici karakter.`, en: `El yapımı. A traditional Turkish baklava with a distinctive lip form.
 
-Freshly crushed walnut. Pure sheep's ghee. Bold, satisfying character.` },
+Freshly crushed walnut. Pure ghee. Bold, satisfying character.` },
     longDesc: { tr: `Dilber Dudağı, Türk tatlı geleneğinin en şiirsel adlı tatlılarından biridir
 ve en belirgin formlularından biri. Yufka hamuru, ortasında ceviz dolgusu
 görünür biçimde kalacak şekilde bir çift dudağı andıran hafif bir eğriyle
@@ -1102,13 +1101,13 @@ distinctive in form. Phyllo pastry is folded and shaped into a gentle curve
 that resembles a pair of lips, with the walnut filling visible at the centre.
 The result is a pastry that is visually elegant but entirely unpretentious in
 flavour: the walnut is robust, the pastry crisp, and the syrup provides just
-enough sweetness to hold everything together. Made with pure sheep's ghee and
+enough sweetness to hold everything together. Made with pure ghee and
 freshly crushed walnut — a traditional Saytad recipe.` },
-    badges: { tr: [`🍯 Sade koyun yağı`, `💋 Kendine özgü dudak formu`, `🫙 Her gün taze`, `📦 Hediye ambalajı`], en: [`🍯 Pure sheep's ghee`, `💋 Distinctive lip form`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🍯 Sade yağ`, `💋 Kendine özgü dudak formu`, `🫙 Her gün taze`, `📦 Hediye ambalajı`], en: [`🍯 Pure ghee`, `💋 Distinctive lip form`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Köken`, en: `Origin` }, val: { tr: `Geleneksel Türk tatlı formu — klasik Saytad tarifi`, en: `A traditional Turkish pastry form — classic Saytad recipe` } },
       { key: { tr: `Kuru yemiş`, en: `Nut filling` }, val: { tr: `Taze çekilmiş ceviz, tuzsuz — dolgu ve görünür özek`, en: `Freshly crushed walnuts — filling and visible centre` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `Sade koyun yağı — her yufka katına uygulanır, geleneksel zenginlik ve çıtırlık sağlar`, en: `Pure sheep's ghee — applied to every layer of phyllo` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `Sade yağ — her yufka katına uygulanır, geleneksel zenginlik ve çıtırlık sağlar`, en: `Pure ghee — applied to every layer of phyllo` } },
       { key: { tr: `Şerbet`, en: `Sherbet` }, val: { tr: `Klasik şeker şerbeti — pişirme sonrası dökülür, ideal emilim için`, en: `Classic sugar syrup — poured after baking for proper absorption` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 2 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `2 days at room temperature · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Yurt genelinde kargo mevcut`, en: `Same-day within Istanbul · Nationwide shipping available` } },
@@ -1116,12 +1115,12 @@ freshly crushed walnut — a traditional Saytad recipe.` },
     ],
     ingredients: [
       { name: { tr: `Yufka (phyllo hamuru)`, en: `Phyllo dough (yufka)` }, detail: { tr: `İnce katman hamur (buğday unu, su, tuz, yumurta akı, az miktarda nişasta)`, en: `Paper-thin sheets (wheat flour, water, salt, egg whites, a small amount of starch)` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `Her yufka katına uygulanan saflaştırılmış koyun tereyağı — tatlıya karakteristik zenginliğini ve çıtırlığını kazandırır`, en: `Clarified sheep's butter applied to every layer of phyllo — gives the pastry its characteristic richness and crispness` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `Her yufka katına uygulanan sade yağ — tatlıya karakteristik zenginliğini ve çıtırlığını kazandırır`, en: `Ghee applied to every layer of phyllo — gives the pastry its characteristic richness and crispness` } },
       { name: { tr: `Taze çekilmiş ceviz`, en: `Freshly crushed walnuts` }, detail: { tr: `Tuzsuz ceviz, taze çekilmiş — dolgu ve görünür özek`, en: `Unsalted walnuts, freshly crushed — filling and visible centre` } },
       { name: { tr: `Şeker şerbeti`, en: `Sugar syrup` }, detail: { tr: `Pancar şekeri, su, limon suyu — pişirme sonrası dökülür, ideal emilim için`, en: `Beet sugar, water, lemon juice — poured after baking for proper absorption` } },
     ],
     ingredientsNote: { tr: ``, en: `` },
-    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Kabuklu yemiş (ceviz)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (walnut)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Kabuklu yemiş (ceviz)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (walnut)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Fıstık yok`, `✓ Yapay katkı maddesi yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No pistachio`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfakları fıstık, fındık ve diğer kabuklu yemişler içeren ürünler üretmektedir. Mutfaklarımız alerjen sertifikalı tesisler değildir.`, en: `Cross-contamination advisory: Saytad kitchens produce products containing pistachios, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities.` },
     featuresEyebrow: { tr: `Farkını Yaratan Özellikler`, en: `What Sets It Apart` },
@@ -1147,12 +1146,12 @@ centrepiece. Freshly crushed each morning, the walnuts retain their natural
 oils and the slightly bitter, earthy quality that makes walnut such a
 satisfying counterpoint to sweet syrup. Where pistachio-based pastries
 are often delicate in flavour, Dilber Dudağı is assertive and robust.` } },
-      { icon: `🍯`, title: { tr: `Sade Koyun Yağı`, en: `Pure Sheep's Ghee` }, desc: { tr: `Dilber Dudağı, Saytad'ın klasik geleneğiyle sade koyun yağı kullanılarak
+      { icon: `🍯`, title: { tr: `Sade Yağ`, en: `Pure Ghee` }, desc: { tr: `Dilber Dudağı, Saytad'ın klasik geleneğiyle sade yağ kullanılarak
 hazırlanan eski geleneksel Türk tatlı formlarından biridir. El açması yufkanın
 her katına sade yağ uygulanır. Sade yağ, tatlıya derin zenginliğini ve
 karakteristik altın çıtırlığını kazandırır — Türk tatlı geleneğinde nesiller
 boyu bu formu tanımlayan nitelikler.`, en: `Dilber Dudağı is one of the older traditional forms of Turkish pastry,
-made in the classic Saytad tradition with pure sheep's ghee (sade koyun yağı)
+made in the classic Saytad tradition with pure ghee (sade yağ)
 applied to every layer of hand-stretched phyllo. The ghee gives the pastry
 its characteristic deep richness and clean, golden crispness — qualities
 that have defined this form for generations in Turkish confectionery.` } },
@@ -1175,11 +1174,11 @@ recognisable — and among the most loaded with cultural association. The name
 translates roughly as "beautiful lady's lips," a reference to its curved, symmetrical
 form. It is a playful name for a serious product: a pastry that prioritises bold
 walnut flavour and textural contrast above all else.`, `At Saytad, the Walnut Dilber Lip is made from hand-stretched phyllo, shaped into
-the characteristic lip form around a freshly crushed walnut filling. Pure sheep's ghee
+the characteristic lip form around a freshly crushed walnut filling. Pure ghee
 (sade yağ) is applied to every layer before baking. After baking to a golden colour,
 sugar syrup is poured over the pieces and allowed to soak through, giving each piece
 its characteristic sweetness and moisture.`, `The result is a product that honours the full tradition of Turkish pastry-making:
-bold walnut flavour, delicate lip form, and the richness that only pure sheep's ghee
+bold walnut flavour, delicate lip form, and the richness that only pure ghee
 can bring. For those looking for something different from the standard baklava range,
 the Walnut Dilber Lip is an excellent introduction to the breadth of Turkish pastry tradition.`] },
     storage: [
@@ -1202,9 +1201,9 @@ A charming, distinctive gift — corporate and bulk orders welcome.` },
     heroSubItalic: { tr: `Altın teller, canlı fıstıklar`, en: `Golden threads, vivid pistachios` },
     heroSub: { tr: `Geleneksel bakır tavada pişirilmiş tel kadayıf.
 
-Taş değirmende öğütülmüş Gaziantep fıstığı. Sade koyun yağı. Bir Gaziantep klasiği.`, en: `Shredded wheat strands cooked on traditional copper pans.
+Taş değirmende öğütülmüş Gaziantep fıstığı. Sade yağ. Bir Gaziantep klasiği.`, en: `Shredded wheat strands cooked on traditional copper pans.
 
-Stone-ground Gaziantep pistachios. Pure sheep's ghee. A Gaziantep staple.` },
+Stone-ground Gaziantep pistachios. Pure ghee. A Gaziantep staple.` },
     longDesc: { tr: `Kadayıf, Gaziantep'in tatlı geleneğinde baklava kadar köklü bir yere sahiptir. Düz
 Kadayıf, bu geleneğin en saf ifadesidir: ince tel kadayıf geleneksel bakır tavalara
 yayılır, taş değirmende öğütülmüş Gaziantep fıstığı ve saf sadeyağıyla bol bol
@@ -1213,16 +1212,16 @@ Hafif şerbetle tamamlanıp üstü taze fıstıkla süslenerek sunulan bu ürün
 ustalığın ve eşsiz lezzetin ifadesidir.`, en: `Kadayıf — the world of shredded wheat pastry — is as central to Gaziantep's sweet
 tradition as baklava itself. The Plain Kadayıf is its purest expression: fine strands
 of shredded wheat are spread across traditional copper pans, layered generously with
-stone-ground Gaziantep pistachios and pure sheep's ghee, and cooked slowly until the
+stone-ground Gaziantep pistachios and pure ghee, and cooked slowly until the
 bottom layer achieves a deep golden crispness while the top remains softer. Finished
 with a light syrup and topped with more vibrant green pistachios, it is a product of
 honest craftsmanship and exceptional flavour.
 Every piece is style.` },
-    badges: { tr: [`🌿 Katkısız`, `🧈 Sade koyun yağı`, `🫙 Günlük taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Katkısız`, `🧈 Sade yağ`, `🫙 Günlük taze`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Menşei`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, Gaziantep tarifine göre`, en: `Made in Istanbul, Gaziantep recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş değirmende öğütülmüş Gaziantep (Antep) fıstığı — dolgu ve üst süsleme`, en: `Stone-ground Gaziantep (Antep) pistachios — in filling and topping` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ kullanılmaz`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ kullanılmaz`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Form`, en: `Form` }, val: { tr: `Düz kadayıf — bakır tavada pişirilmiş, çıtır alt kat, yumuşak üst kat`, en: `Flat layered kadayıf (düz) — cooked on copper pan, crispy base, softer top` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 2 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `2 days at room temp · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Türkiye geneli kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -1230,12 +1229,12 @@ Every piece is style.` },
     ],
     ingredients: [
       { name: { tr: `Tel kadayıf`, en: `Tel kadayıf (shredded wheat)` }, detail: { tr: `İnce tel kadayıf hamuru (buğday unu, su, tuz, yumurta akı)`, en: `Fine shredded wheat strands (wheat flour, water, salt, egg whites)` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, ilave yağ yok`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ yok`, en: `100% ghee, no added oils` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş değirmende öğütülmüş, erken hasat Antep fıstığı (Pistacia vera), tuzsuz ve kavurmasız — dolgu ve süsleme`, en: `Stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted and unroasted — used in filling and as topping` } },
       { name: { tr: `Şeker şurubu`, en: `Sugar syrup` }, detail: { tr: `Türkiye'de üretilen yerel pancar şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
     ],
     ingredientsNote: { tr: `Tedarik notu: Saytad ürünlerinin hiçbirinde yapay aroma, renklendirici veya koruyucu kullanılmaz. Fıstıklar her sezon doğrudan Gaziantep'ten temin edilir. Tüm bileşenler izlenebilirdir.`, en: `Note on sourcing: No artificial flavourings, colourings or preservatives are used. Pistachios are sourced fresh each season directly from Gaziantep. All ingredients are traceable.` },
-    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu yemiş (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Yapay katkı yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfaklarında ceviz, fındık ve diğer sert kabuklu yemişler içeren ürünler de üretilmektedir. Mutfaklarımız sertifikalı alerjen-free tesisler değildir.`, en: `Cross-contamination advisory: Saytad kitchens produce products containing walnuts, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities. Customers with severe nut allergies should take this into account.` },
     featuresEyebrow: { tr: `Neden Fark Yaratıyor?`, en: `What Sets It Apart` },
@@ -1309,28 +1308,28 @@ Corporate and bulk orders welcome — contact us to discuss your needs.` },
     heroSubItalic: { tr: `Altın teller, derin ceviz lezzeti`, en: `Golden threads, earthy walnut depth` },
     heroSub: { tr: `El yapımı. Geleneksel bakır tavada pişirilmiş tel kadayıf.
 
-Taze çekilmiş Türk cevizi. Sade koyun yağı. Tatmin edici, toprak kokusu taşıyan bir tatlı.`, en: `El yapımı. Shredded wheat strands cooked on traditional copper pans.
+Taze çekilmiş Türk cevizi. Sade yağ. Tatmin edici, toprak kokusu taşıyan bir tatlı.`, en: `El yapımı. Shredded wheat strands cooked on traditional copper pans.
 
-Freshly chopped Turkish walnuts. Pure sheep's ghee. Rich, grounding sweetness.` },
+Freshly chopped Turkish walnuts. Pure ghee. Rich, grounding sweetness.` },
     longDesc: { tr: `Cevizli Kadayıf, Gaziantep'in tel hamur geleneğinin daha toprak kokusu taşıyan,
 daha sade ifadesidir. Bakır tavada pişirilen tel kadayıf strands, taze çekilmiş
-Türk cevizi ve sade koyun yağıyla bolca katmanlanır; derin altın renkli bir kıvama
+Türk cevizi ve sade yağla bolca katmanlanır; derin altın renkli bir kıvama
 ulaşana dek kısık ateşte bırakılır. Ardından dikkatlice uygulanan şerbetle
 buluşur. Sonuç; syrup'ın tatlılığıyla cevizin hafif acımsı dokusu arasında
 mükemmel bir denge kuran, her lokmada tatmin eden bir lezzettir.
 Taş fırın geleneğiyle pişirilir.`, en: `Walnut Kadayıf is the earthier, more rustic expression of Gaziantep's shredded wheat
 tradition. Where pistachio kadayıf dazzles with bright colour, the walnut version
 rewards with depth — fine tel kadayıf strands cooked on copper pans until deeply
-golden, filled generously with freshly chopped Turkish walnuts and pure sheep's ghee,
+golden, filled generously with freshly chopped Turkish walnuts and pure ghee,
 then finished with a balanced syrup. The result is a product with a rounder, more
 complex sweetness and a satisfying, grounding flavour that has endured in Turkish
 sweet culture for centuries.
 Every piece is oven, stone, baked.` },
-    badges: { tr: [`🌿 Koruyucu yok`, `🧈 Sade koyun yağı`, `🫙 Her gün taze üretim`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Koruyucu yok`, `🧈 Sade yağ`, `🫙 Her gün taze üretim`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Menşei`, en: `Origin` }, val: { tr: `İstanbul'da üretilmektedir, geleneksel Gaziantep tarifi`, en: `Made in Istanbul, traditional Gaziantep recipe` } },
       { key: { tr: `Ceviz`, en: `Walnut` }, val: { tr: `Taze çekilmiş Türk cevizi — bol miktarda iç dolgu`, en: `Freshly chopped Turkish walnuts — generous filling throughout` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ yok`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ yok`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Form`, en: `Form` }, val: { tr: `Düz katmanlı kadayıf — bakır tavada pişirilmiş, çıtır taban, yumuşak üst`, en: `Flat layered kadayıf (düz) — cooked on copper pan, crispy base, softer top` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 2 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `2 days at room temp · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Tüm Türkiye'ye kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -1338,12 +1337,12 @@ Every piece is oven, stone, baked.` },
     ],
     ingredients: [
       { name: { tr: `Tel kadayıf`, en: `Tel kadayıf (shredded wheat)` }, detail: { tr: `İnce tel hamur (buğday unu, su, tuz, yumurta akı)`, en: `Fine shredded wheat strands (wheat flour, water, salt, egg whites)` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 sade koyun yağı, ilave yağ yok`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ yok`, en: `100% ghee, no added oils` } },
       { name: { tr: `Türk cevizi`, en: `Turkish walnuts` }, detail: { tr: `Taze çekilmiş, tuzsuz — kadayıf katmanları arasında bol dolgu`, en: `Freshly chopped, unsalted — generous filling between kadayıf layers` } },
       { name: { tr: `Şeker şerbet`, en: `Sugar syrup` }, detail: { tr: `Türkiye'de üretilen şeker pancarı şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
     ],
     ingredientsNote: { tr: `Kaynak notu: Yapay aroma, renklendirici veya koruyucu madde kullanılmamaktadır. Cevizler her sezon taze temin edilmektedir. Tüm malzemeler izlenebilirdir.`, en: `Note on sourcing: No artificial flavourings, colourings or preservatives are used. Walnuts are sourced fresh each season. All ingredients are traceable.` },
-    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu meyve (ceviz)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (walnut)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu meyve (ceviz)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (walnut)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Yapay katkı maddesi yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfakları fıstık, fındık ve diğer sert kabuklu meyvelerin kullanıldığı ürünler de üretmektedir. Mutfaklarımız sertifikalı alerjen-serbest tesis değildir. Ağır sert kabuklu meyve alerjisi olan müşterilerimizin bunu göz önünde bulundurması gerekmektedir.`, en: `Cross-contamination advisory: Saytad kitchens produce products containing pistachios, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities. Customers with severe nut allergies should take this into account.` },
     featuresEyebrow: { tr: `Farkı Yaratan`, en: `What Sets It Apart` },
@@ -1359,7 +1358,7 @@ layer. The copper surface imparts a gentle caramelisation that cannot be
 reproduced with modern bakeware.` } },
       { icon: `🌰`, title: { tr: `Bol Ceviz Dolgusu`, en: `Generous Walnut Filling` }, desc: { tr: `Taze çekilmiş Türk cevizleri, kadayıf telleri arasına bolca katmanlanır.
 Her lokmada belirgin olan hafif acımsı, toprak kokusu; şerbetin tatlılığı
-ve sade koyun yağının zenginliği ile mükemmel bir denge kurar.`, en: `Freshly chopped Turkish walnuts are layered generously between the kadayıf strands,
+ve sade yağın zenginliği ile mükemmel bir denge kurar.`, en: `Freshly chopped Turkish walnuts are layered generously between the kadayıf strands,
 ensuring that every bite carries their distinctive earthy, slightly bitter edge —
 a perfect counterpoint to the sweetness of the syrup and the richness of the ghee.` } },
       { icon: `✨`, title: { tr: `Daha Derin, Yuvarlak Bir Tatlılık`, en: `Deeper, Rounder Sweetness` }, desc: { tr: `Ceviz, şerbetle fıstıktan farklı etkileşir — daha fazla emerek bir sıcaklık
@@ -1378,7 +1377,7 @@ Anadolu'daki evlerde ve küçük dükkânlarda tercih edilen dolgu malzemesiydi.
 Cevizli Kadayıf bu daha eski, daha sessiz geleneği taşır — törenden çok günlük
 yaşama ait, sevilirliğini erişilebilirliğinden ve dürüstlüğünden alan bir ürün.`, `Saytad'da Cevizli Kadayıfı, tüm tel hamur ürünlerimizde kullandığımız yöntemle
 hazırlıyoruz: Taze tel kadayıf bakır tavalara serilir, taze çekilmiş Türk cevizi
-ve sade koyun yağıyla katmanlanır; taban derin ve eşit altın rengini alana kadar
+ve sade yağla katmanlanır; taban derin ve eşit altın rengini alana kadar
 pişirilir. Ardından tepsi çevrilir ve şerbet dikkatle uygulanır — telleri
 birbirine bağlayacak ve ceviz dolgusunu tamamlayacak kadar, ama bastırmayacak
 kadar.`, `Ortaya çıkan ürün sessiz bir özgüvene sahiptir: süslü değil, karmaşık değil,
@@ -1414,13 +1413,13 @@ Corporate and bulk orders welcome — contact us to discuss your needs.` },
     heroSubItalic: { tr: `Bükülmüş, sarılmış, fıstıkla dolu`, en: `Twisted, rolled, pistachio-filled` },
     heroSub: { tr: `El yapımı. Fıstık çekirdeğinin etrafına sıkıca sarılmış tel kadayıf.
 
-Sade koyun yağı. Eşit çıtırlık. Yapısal olarak cesur bir kadayıf formu.`, en: `El yapımı. Shredded wheat twisted and rolled around a pistachio core.
+Sade yağ. Eşit çıtırlık. Yapısal olarak cesur bir kadayıf formu.`, en: `El yapımı. Shredded wheat twisted and rolled around a pistachio core.
 
-Pure sheep's ghee. Uniform crunch. A bold, structured kadayıf form.` },
+Pure ghee. Uniform crunch. A bold, structured kadayıf form.` },
     longDesc: { tr: `Burma, Türkçede bükülmüş veya burulmuş anlamına gelir — ve bu kelime kadayıf
 ailesinin en görsel açıdan etkileyici üyesini tam olarak tanımlar. Taze tel kadayıf
 şeritleri, taş öğütme Gaziantep fıstığıyla bolca doldurulduktan sonra sıkıca sarılıp
-bükülerek sade koyun yağında pişirilir. Bu teknik, her parçanın tüm yüzeyinde eşit
+bükülerek sade yağda pişirilir. Bu teknik, her parçanın tüm yüzeyinde eşit
 çıtırlık sağlar. Büyük bir tepsiye sıra sıra dizilmiş Burma Kadayıf, tatmak
 kadar bakmak için de ilgi çekicidir.`, en: `Burma — meaning twisted or wrung in Turkish — describes one of the most visually
 striking forms of kadayıf. Fresh tel kadayıf strands are spread, filled generously
@@ -1429,11 +1428,11 @@ compact cylinders before being cooked in pure ghee. The rolling creates a unifor
 crunch throughout the entire piece — no soft centre, no gradation — and the tightly
 packed pistachio core ensures that every bite delivers a concentrated hit of flavour.
 Served in rows, Burma Kadayıf is as arresting to look at as it is to eat.` },
-    badges: { tr: [`🌿 Koruyucu yok`, `🧈 Sade koyun yağı`, `🫙 Her gün taze üretim`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Koruyucu yok`, `🧈 Sade yağ`, `🫙 Her gün taze üretim`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Menşei`, en: `Origin` }, val: { tr: `İstanbul'da üretilmektedir, geleneksel Gaziantep tarifi`, en: `Made in Istanbul, traditional Gaziantep recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş öğütme Antep fıstığı — her sarmanın içine yoğun dolgu olarak yerleştirilmiş`, en: `Stone-ground Gaziantep (Antep) pistachios — packed as core filling inside every roll` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ yok`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ yok`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Form`, en: `Form` }, val: { tr: `Burma (bükülmüş sarma) — silindirik, eşit çıtırlık, her iki uçta görünür fıstık dolgu`, en: `Burma (twisted roll) — cylindrical, uniform crunch, pistachio core visible at both ends` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 2 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `2 days at room temp · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Tüm Türkiye'ye kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -1441,12 +1440,12 @@ Served in rows, Burma Kadayıf is as arresting to look at as it is to eat.` },
     ],
     ingredients: [
       { name: { tr: `Tel kadayıf`, en: `Tel kadayıf (shredded wheat)` }, detail: { tr: `İnce tel hamur (buğday unu, su, tuz, yumurta akı)`, en: `Fine shredded wheat strands (wheat flour, water, salt, egg whites)` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 sade koyun yağı, ilave yağ yok`, en: `100% clarified sheep's butter, no added oils` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, ilave yağ yok`, en: `100% ghee, no added oils` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş öğütme, erken hasat Antep fıstığı (Pistacia vera), tuzsuz ve kavurmasız — her sarmanın içine yoğun dolgu olarak yerleştirilmiş`, en: `Stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted and unroasted — tightly packed as core filling inside every roll` } },
       { name: { tr: `Şeker şerbet`, en: `Sugar syrup` }, detail: { tr: `Türkiye'de üretilen şeker pancarı şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
     ],
     ingredientsNote: { tr: `Kaynak notu: Yapay aroma, renklendirici veya koruyucu madde kullanılmamaktadır. Fıstıklar her sezon doğrudan Gaziantep'ten taze temin edilmektedir. Tüm malzemeler izlenebilirdir.`, en: `Note on sourcing: No artificial flavourings, colourings or preservatives are used. Pistachios are sourced fresh each season directly from Gaziantep. All ingredients are traceable.` },
-    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Yapay katkı maddesi yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfakları ceviz, fındık ve diğer sert kabuklu meyvelerin kullanıldığı ürünler de üretmektedir. Mutfaklarımız sertifikalı alerjen-serbest tesis değildir. Ağır sert kabuklu meyve alerjisi olan müşterilerimizin bunu göz önünde bulundurması gerekmektedir.`, en: `Cross-contamination advisory: Saytad kitchens produce products containing walnuts, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities. Customers with severe nut allergies should take this into account.` },
     featuresEyebrow: { tr: `Farkı Yaratan`, en: `What Sets It Apart` },
@@ -1484,7 +1483,7 @@ porsiyonlanırken, Burma Kadayıf parça parça inşa edilir. Her sarma ayrı ay
 şekillendirilir: bir miktar tel kadayıf düz bir yüzeye serilir, uzunluğu boyunca
 bol fıstık yerleştirilir ve tüm parça dolguyu içine kilitlemek için sıkıca sarılıp
 bükülür. Sarma işlemi hem beceri hem de hız gerektiren bir işlemdir — tel hamur,
-pişirmenin telleri sertleştirmesinden önce hâlâ işlenebilir durumdayken şekillendirilmelidir.`, `Sarılmış parçalar tavaya sıkışık biçimde yerleştirilir ve sade koyun yağında pişirilir.
+pişirmenin telleri sertleştirmesinden önce hâlâ işlenebilir durumdayken şekillendirilmelidir.`, `Sarılmış parçalar tavaya sıkışık biçimde yerleştirilir ve sade yağda pişirilir.
 Yağ, dış yüzeyin her teliyle eşit şekilde buluşur. Derin altın rengi ve çıtırlığa
 ulaşınca çıkarılır; şerbet uygulanır — silindirik form, şerbetin havuzlanmadan eşit
 dağılması için dikkatli bir uygulama gerektirdiğinden bu aşama da titizlik ister.`, `Ortaya çıkan sonuç, kadayıf ailesinin yapısal olarak en tatmin edici parçalarından
@@ -1523,21 +1522,21 @@ Corporate and bulk orders welcome — contact us to discuss your needs.` },
     heroSubItalic: { tr: `Sarılı, çıtır, fıstıkla dolu`, en: `Wrapped, crisp, pistachio-filled` },
     heroSub: { tr: `El yapımı. Antep fıstığı dolgusunun etrafına bohça gibi sarılmış tel kadayıf.
 
-Sade koyun yağı. Dışı çıtır, içi bol fıstıklı.`, en: `Handmade. Shredded wheat wrapped like a parcel around a Gaziantep pistachio filling.
+Sade yağ. Dışı çıtır, içi bol fıstıklı.`, en: `Handmade. Shredded wheat wrapped like a parcel around a Gaziantep pistachio filling.
 
-Pure sheep's ghee. Crisp outside, full of pistachio inside.` },
+Pure ghee. Crisp outside, full of pistachio inside.` },
     longDesc: { tr: `Bohça, kıymetli şeyleri sarıp taşımak için kullanılan kumaşın adıdır. Bu kadayıf
 da öyle hazırlanır: tel kadayıf, Antep fıstığı dolgusunun etrafına küçük bir bohça
-gibi sarılır, sade koyun yağında altın rengini alana kadar pişirilir ve şerbetlenir.
+gibi sarılır, sade yağda altın rengini alana kadar pişirilir ve şerbetlenir.
 Dışı çıtır, içi bol fıstıklıdır.`, en: `Bohça is the Turkish word for a cloth bundle used to wrap and carry precious things.
 This kadayıf is made the same way: tel kadayıf is wrapped around a Gaziantep pistachio
-filling like a small parcel, baked in clarified sheep's butter until golden, then
+filling like a small parcel, baked in ghee until golden, then
 finished with syrup. Crisp on the outside, full of pistachio inside.` },
-    badges: { tr: [`🌿 Koruyucu yok`, `🧈 Sade koyun yağı`, `🫙 Her gün taze üretim`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`🌿 Koruyucu yok`, `🧈 Sade yağ`, `🫙 Her gün taze üretim`, `📦 Hediye ambalajı`], en: [`🌿 No preservatives`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Menşei`, en: `Origin` }, val: { tr: `İstanbul'da üretilmektedir, Gaziantep tarifi`, en: `Made in Istanbul, Gaziantep recipe` } },
       { key: { tr: `Dolgu`, en: `Filling` }, val: { tr: `Gaziantep (Antep) fıstığı`, en: `Gaziantep (Antep) pistachios` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı, bitkisel yağ yok`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ yok`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Form`, en: `Form` }, val: { tr: `Bohça (sarılı paket) — fıstık dolgunun etrafına sarılmış tel kadayıf`, en: `Bohça (parcel) — shredded wheat wrapped around a pistachio filling` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Oda sıcaklığında 2 gün · Buzdolabında saklamayın (nişasta soğukta bayatlar)`, en: `2 days at room temp · Do not refrigerate (the starch goes stale faster in the cold)` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Tüm Türkiye'ye kargo`, en: `Same-day within Istanbul · Nationwide shipping` } },
@@ -1545,12 +1544,12 @@ finished with syrup. Crisp on the outside, full of pistachio inside.` },
     ],
     ingredients: [
       { name: { tr: `Tel kadayıf`, en: `Tel kadayıf (shredded wheat)` }, detail: { tr: `İnce tel hamur (buğday unu, su, tuz, yumurta akı)`, en: `Fine shredded wheat strands (wheat flour, water, salt, egg whites)` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 sade koyun yağı, bohçanın pişirilmesinde kullanılır`, en: `100% clarified sheep's butter, used for baking the parcel` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, bohçanın pişirilmesinde kullanılır`, en: `100% ghee, used for baking the parcel` } },
       { name: { tr: `Antep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Gaziantep fıstığı, bohçanın iç dolgusu`, en: `Gaziantep pistachios, the filling inside the parcel` } },
       { name: { tr: `Şeker şerbet`, en: `Sugar syrup` }, detail: { tr: `Türkiye'de üretilen şeker pancarı şekeri, su, kristalleşmeyi önlemek için birkaç damla limon suyu`, en: `Local beet sugar produced in Turkey, water, a few drops of lemon juice to prevent crystallisation` } },
     ],
     ingredientsNote: { tr: `Yapay aroma, renklendirici veya koruyucu kullanılmaz.`, en: `No artificial flavourings, colourings or preservatives are used.` },
-    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Yapay katkı maddesi yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfakları ceviz, fındık ve diğer sert kabuklu meyvelerin kullanıldığı ürünler de üretmektedir. Mutfaklarımız sertifikalı alerjen-serbest tesis değildir. Ağır sert kabuklu meyve alerjisi olan müşterilerimizin bunu göz önünde bulundurması gerekmektedir.`, en: `Cross-contamination advisory: Saytad kitchens produce products containing walnuts, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities. Customers with severe nut allergies should take this into account.` },
     featuresEyebrow: { tr: `Farkı Yaratan`, en: `What Sets It Apart` },
@@ -1561,18 +1560,17 @@ finished with syrup. Crisp on the outside, full of pistachio inside.` },
 Her parça kendi içinde kapalı bir bohçadır.`, en: `The kadayıf is not spread flat in a tray; it is wrapped piece by piece around
 the pistachio filling. Each piece is a closed little parcel.` } },
       { icon: `🟢`, title: { tr: `Bol Antep Fıstığı`, en: `Plenty of Pistachio` }, desc: { tr: `İçi Gaziantep fıstığıyla doldurulur. Her ısırıkta fıstık hissedilir.`, en: `The inside is filled with Gaziantep pistachios, so you taste pistachio in every bite.` } },
-      { icon: `✨`, title: { tr: `Çıtır Dış`, en: `Crisp Outside` }, desc: { tr: `Dış yüzey sade koyun yağında pişer ve çıtır kalır; şerbet onu ağırlaştırmadan tatlandırır.`, en: `The outside bakes in clarified sheep's butter and stays crisp; the syrup sweetens it without making it heavy.` } },
+      { icon: `✨`, title: { tr: `Çıtır Dış`, en: `Crisp Outside` }, desc: { tr: `Dış yüzey sade yağda pişer ve çıtır kalır; şerbet onu ağırlaştırmadan tatlandırır.`, en: `The outside bakes in ghee and stays crisp; the syrup sweetens it without making it heavy.` } },
     ],
     storyEyebrow: { tr: `Arkasındaki Zanaat`, en: `The Craft Behind It` },
     storyTitle: { tr: `Bohça:`, en: `Bohça:` },
     storyTitleEm: { tr: `Hediye Formu`, en: `The Gift Form` },
     story: { tr: [`Türk kültüründe bohça; değerli şeyleri, hediyeleri, hatta çeyizi sarmak ve taşımak
 için kullanılan kumaş parçasıdır. Bu kadayıfa verilen isim de buradan gelir: her parça
-bir bohça gibi hazırlanır.`, `Saytad'da tel kadayıf, Antep fıstığı dolgusunun etrafına sarılıp kapatılır, sade koyun
-yağında altın rengini alana kadar pişirilir ve şerbetlenir. Dışı çıtır, içi fıstıklıdır.`], en: [`In Turkish culture, a bohça is a bundle of fabric used to wrap and carry precious
+bir bohça gibi hazırlanır.`, `Saytad'da tel kadayıf, Antep fıstığı dolgusunun etrafına sarılıp kapatılır, sade yağda altın rengini alana kadar pişirilir ve şerbetlenir. Dışı çıtır, içi fıstıklıdır.`], en: [`In Turkish culture, a bohça is a bundle of fabric used to wrap and carry precious
 things: gifts, belongings, even a bride's dowry. This kadayıf takes its name from it,
 because each piece is made like a small parcel.`, `At Saytad, tel kadayıf is wrapped around a Gaziantep pistachio filling, sealed, baked in
-clarified sheep's butter until golden, and finished with syrup. Crisp outside, pistachio inside.`] },
+ghee until golden, and finished with syrup. Crisp outside, pistachio inside.`] },
     storage: [
       { icon: `🌡️`, title: { tr: `Oda Sıcaklığı`, en: `Room Temperature` }, val: { tr: `2 Gün`, en: `2 Days` }, note: { tr: `Serin ve kuru ortamda saklayın — kadayıf baklavadan daha hızlı yumuşar`, en: `Store in a cool, dry place — kadayıf softens faster than baklava` } },
       { icon: `❄️`, title: { tr: `Buzdolabı`, en: `Refrigerator` }, val: { tr: `Önerilmez`, en: `Not recommended` }, note: { tr: `Buzdolabında saklamayın — hamurdaki nişasta soğukta daha hızlı bayatlar`, en: `Do not refrigerate — the starch in the pastry goes stale faster in the cold` } },
@@ -1593,15 +1591,15 @@ Corporate and bulk orders welcome — contact us to discuss your needs.` },
     heroSubItalic: { tr: `Soğutulmuş, ipeksi, ferahlatıcı`, en: `Chilled, silky, refreshingly light` },
     heroSub: { tr: `El yapımı. Soğuk usülde hazırlanmış klasik Saytad fıstıklı baklava.
 
-Taş öğütme Gaziantep fıstığı. Sade koyun yağı. Soğuk servis — damakta daha hafif.`, en: `The classic Saytad pistachio baklava, prepared in the cold tradition.
+Taş öğütme Gaziantep fıstığı. Sade yağ. Soğuk servis — damakta daha hafif.`, en: `The classic Saytad pistachio baklava, prepared in the cold tradition.
 
-Stone-ground Gaziantep pistachios. Pure sheep's ghee. Served chilled — lighter on the palate.` },
+Stone-ground Gaziantep pistachios. Pure ghee. Served chilled — lighter on the palate.` },
     longDesc: { tr: `Soğuk Baklava, yufka ve şerbetin klasik sıcak yöntemden farklı biçimde işlendiği
 özgün bir hazırlık usülüdür. Sonuç; belirgin biçimde daha hafif ve daha ipeksi
 dokulu bir baklavadır: katmanlar çıtır değil yumuşak ve akıcıdır, tatlılık daha
 ölçülü ve zariftir; genel izlenim yoğun bir zenginlik yerine rafine ve ferahlatıcı
 bir tatlıdır. Saytad'ın Fıstıklı Soğuk Baklavası, klasik fıstıklı baklavamızdaki
-aynı taş öğütme Gaziantep fıstığını ve sade koyun yağını kullanır — fark tamamen
+aynı taş öğütme Gaziantep fıstığını ve sade yağı kullanır — fark tamamen
 hazırlık yöntemi ve servis sıcaklığındadır.`, en: `Cold Baklava — soğuk baklava — is a distinct preparation where the phyllo is handled
 and the syrup applied differently from the classic hot method. The result is a baklava
 with a noticeably lighter, silkier texture: the layers are tender rather than crisp,
@@ -1610,11 +1608,11 @@ dessert rather than an intensely rich one. At Saytad, our Pistachio Cold Baklava
 the same stone-ground Gaziantep pistachios and pure ghee as our standard pistachio
 baklava — the difference is entirely in the preparation and serving temperature.
 Every piece is perfection.` },
-    badges: { tr: [`❄️ Soğuk servis`, `🧈 Sade koyun yağı`, `🫙 Her gün taze üretim`, `📦 Hediye ambalajı`], en: [`❄️ Served chilled`, `🧈 Pure sheep's ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
+    badges: { tr: [`❄️ Soğuk servis`, `🧈 Sade yağ`, `🫙 Her gün taze üretim`, `📦 Hediye ambalajı`], en: [`❄️ Served chilled`, `🧈 Pure ghee`, `🫙 Made fresh daily`, `📦 Gift packaging`] },
     meta: [
       { key: { tr: `Menşei`, en: `Origin` }, val: { tr: `İstanbul'da üretilmektedir, Gaziantep tarifi`, en: `Made in Istanbul, Gaziantep recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş öğütme Gaziantep (Antep) fıstığı — dolgu ve süsleme`, en: `Stone-ground Gaziantep (Antep) pistachios — filling and topping` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade koyun yağı (arıtılmış koyun tereyağı), bitkisel yağ yok`, en: `100% pure sheep's ghee (clarified sheep's butter), no vegetable oils` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `%100 sade yağ, bitkisel yağ yok`, en: `100% pure ghee, no vegetable oils` } },
       { key: { tr: `Stil`, en: `Style` }, val: { tr: `Soğuk hazırlık — sıcak şerbetli baklavaya kıyasla daha hafif, daha ipeksi doku · Soğuk servis edilmeli`, en: `Cold preparation — lighter, silkier texture than hot-syrup baklava · Must be served chilled` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Buzdolabında 3 güne kadar · Oda sıcaklığında saklamayın`, en: `Up to 3 days refrigerated · Do not store at room temperature` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Soğutmalı ambalaj kullanılır`, en: `Same-day within Istanbul · Refrigerated packaging used` } },
@@ -1622,12 +1620,12 @@ Every piece is perfection.` },
     ],
     ingredients: [
       { name: { tr: `Yufka (baklavalık)`, en: `Phyllo dough (yufka)` }, detail: { tr: `İnce kağıt gibi yufka (buğday unu, su, tuz, yumurta akı, az miktarda nişasta)`, en: `Paper-thin sheets (wheat flour, water, salt, egg whites, a small amount of starch)` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 sade koyun yağı, her yufka katmanına sürülür`, en: `100% clarified sheep's butter, brushed between every phyllo layer` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, her yufka katmanına sürülür`, en: `100% ghee, brushed between every phyllo layer` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş öğütme, erken hasat Antep fıstığı (Pistacia vera), tuzsuz — dolgu ve süslemede kullanılır`, en: `Stone-ground, early-harvest Antep pistachios (Pistacia vera), unsalted — filling and topping` } },
       { name: { tr: `Şeker şerbet (soğuk uygulama)`, en: `Sugar syrup (cold application)` }, detail: { tr: `Türkiye'de üretilen şeker pancarı şekeri, su, limon suyu — karakteristik hafif dokuyu elde etmek için soğuk uygulanır`, en: `Local beet sugar, water, lemon juice — applied cold to achieve the characteristic lighter texture` } },
     ],
     ingredientsNote: { tr: `Hazırlık notu: Soğuk baklava, klasik baklavamızla aynı kaliteli malzemeleri kullanır. Fark yöntemde ve sıcaklıktadır — şerbet soğuk uygulanarak daha hafif bir emilim ve daha yumuşak doku elde edilir. Ek süt ürünü veya krema eklenmez.`, en: `Note on preparation: Cold baklava uses the same premium ingredients as our classic baklava. The difference is in method and temperature — the syrup is applied cold, resulting in a lighter, more delicate texture. No additional dairy or cream is added.` },
-    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Yapay katkı maddesi yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No artificial additives`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfakları ceviz, fındık ve diğer sert kabuklu meyvelerin kullanıldığı ürünler de üretmektedir. Mutfaklarımız sertifikalı alerjen-serbest tesis değildir.`, en: `Cross-contamination advisory: Saytad kitchens produce products containing walnuts, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities. Customers with severe nut allergies should take this into account.` },
     featuresEyebrow: { tr: `Farkı Yaratan`, en: `What Sets It Apart` },
@@ -1665,12 +1663,12 @@ one of the most requested items at Saytad during the summer months.` } },
 doğmuştur. Klasik baklava sıcak şerbet uygulaması ve oda sıcaklığında servisiyle
 yaz sıcağında ağır gelebilir. Gaziantep'teki ustalar, aynı ikonik lezzet profilini
 yaz sofrasına daha uygun bir formda sunmanın yolunu soğuk yöntemde bulmuşlardır.`, `Saytad'da Soğuk Baklavamızı, klasik serimizle aynı malzemeler ve aynı özenle
-hazırlıyoruz. Yufka katmanları sade koyun yağı ve fıstık dolgusuyla hazırlanır;
+hazırlıyoruz. Yufka katmanları sade yağ ve fıstık dolgusuyla hazırlanır;
 ancak şerbet süreci farklı işlenir — daha hafif emilim ve daha yumuşak doku
 oluşturacak biçimde soğuk uygulanır. Bitmiş ürün soğutulur; bu işlem katmanları
 nazikçe pekiştirir ve tatlının ferahlatıcı niteliğini güçlendirir.`, `Sonuç olarak hem tanıdık hem de yeni hissettiren bir ürün ortaya çıkar:
 Saytad'ın fıstıklı baklavasının vazgeçilmez karakteri — canlı yeşil fıstıklar,
-sade koyun yağı zenginliği, Gaziantep mirası — ama hava sıcak olduğunda bile ikinci
+sade yağ zenginliği, Gaziantep mirası — ama hava sıcak olduğunda bile ikinci
 bir dilime davet eden bir hafiflikle ifade edilmiş.`], en: [`Cold baklava emerged from the practical needs of Turkish pastry culture in warm
 climates. Classical baklava, with its hot syrup application and room-temperature
 serving, can feel heavy in the heat. Bakers in Gaziantep developed the cold method
@@ -1704,9 +1702,9 @@ Corporate and bulk orders welcome — contact us to discuss your needs.` },
     heroSubItalic: { tr: `Soğutulmuş fıstıklı, beyaz çikolata kaplı`, en: `Chilled pistachio, white chocolate shell` },
     heroSub: { tr: `Beyaz çikolataya batırılmış fıstıklı soğuk baklava.
 
-Sade koyun yağı. Taş öğütme Gaziantep fıstığı. Çağdaş bir füzyon tatlısı.`, en: `Pistachio cold baklava coated in smooth white chocolate.
+Sade yağ. Taş öğütme Gaziantep fıstığı. Çağdaş bir füzyon tatlısı.`, en: `Pistachio cold baklava coated in smooth white chocolate.
 
-Pure sheep's ghee. Stone-ground Gaziantep pistachios. A contemporary fusion dessert.` },
+Pure ghee. Stone-ground Gaziantep pistachios. A contemporary fusion dessert.` },
     longDesc: { tr: `Bu ürün, Fıstıklı Soğuk Baklavamızla başlar — fıstık dolgulu, hafif ve ipeksi —
 ve ardından soğutmanın ardından üzerine uygulanan düzgün bir beyaz çikolata
 kaplamayla çağdaş şekerleme sanatına bir adım atar. Beyaz çikolata
@@ -1726,20 +1724,20 @@ Every piece is premium.` },
       { key: { tr: `Menşei`, en: `Origin` }, val: { tr: `İstanbul'da üretilmektedir, çağdaş Saytad tarifi`, en: `Made in Istanbul, contemporary Saytad recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş öğütme Gaziantep (Antep) fıstığı — dolgu ve süsleme`, en: `Stone-ground Gaziantep (Antep) pistachios — filling and topping` } },
       { key: { tr: `Kaplama`, en: `Coating` }, val: { tr: `Soğuk hazırlıktan sonra uygulanan düzgün beyaz çikolata — soğutulunca sertleşir`, en: `Smooth white chocolate applied after cold preparation — sets firm when chilled` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `Baklava için sade koyun yağı; beyaz çikolata süt yağı içerir`, en: `Pure sheep's ghee (clarified sheep's butter) for baklava; white chocolate contains milk fats` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `Baklava için sade yağ; beyaz çikolata süt yağı içerir`, en: `Pure ghee for baklava; white chocolate contains milk fats` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Buzdolabında 3 güne kadar · Her zaman soğuk muhafaza edilmeli`, en: `Up to 3 days refrigerated · Must be kept chilled at all times` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Soğutmalı ambalaj kullanılır`, en: `Same-day within Istanbul · Refrigerated packaging used` } },
       { key: { tr: `Şubeler`, en: `Locations` }, val: { tr: `Saytad Bahçeşehir · Saytad Yeşilköy`, en: `Saytad Bahçeşehir · Saytad Yeşilköy` } },
     ],
     ingredients: [
       { name: { tr: `Yufka (baklavalık)`, en: `Phyllo dough (yufka)` }, detail: { tr: `İnce kağıt gibi yufka (buğday unu, su, tuz, yumurta akı, az miktarda nişasta)`, en: `Paper-thin sheets (wheat flour, water, salt, egg whites, a small amount of starch)` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 sade koyun yağı, her yufka katmanına sürülür`, en: `100% clarified sheep's butter, brushed between every phyllo layer` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, her yufka katmanına sürülür`, en: `100% ghee, brushed between every phyllo layer` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş öğütme, erken hasat Antep fıstığı, tuzsuz — dolgu ve süslemede kullanılır`, en: `Stone-ground, early-harvest Antep pistachios, unsalted — filling and topping` } },
       { name: { tr: `Şeker şerbet (soğuk uygulama)`, en: `Sugar syrup (cold application)` }, detail: { tr: `Şeker pancarı şekeri, su, limon suyu — daha hafif doku için soğuk uygulanır`, en: `Beet sugar, water, lemon juice — applied cold for lighter texture` } },
       { name: { tr: `Beyaz çikolata kaplama`, en: `White chocolate coating` }, detail: { tr: `Beyaz çikolata (kakao yağı, şeker, tam yağlı süt tozu, vanilya) — soğutmanın ardından ince dış kabuk olarak uygulanır`, en: `White chocolate (cocoa butter, sugar, whole milk powder, vanilla) — applied as a thin outer shell after chilling` } },
     ],
-    ingredientsNote: { tr: `Beyaz çikolata notu: Beyaz çikolata kaplaması, sade koyun yağından gelen süte ek olarak süt katıları içermektedir. Beyaz çikolata genellikle emülsifikatör olarak soya lesitini içerir — soya hassasiyeti olan müşterilerimizin bunu göz önünde bulundurması gerekmektedir.`, en: `Note on white chocolate: The white chocolate coating contains milk solids in addition to the milk from sheep's ghee. White chocolate typically contains soya lecithin as an emulsifier — customers with soya sensitivity should take this into account.` },
-    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade koyun yağı + beyaz çikolata)`, `⚠ Soya (beyaz çikolata emülsifikatörü)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter + white chocolate)`, `⚠ Soya (white chocolate emulsifier)`, `⚠ Egg (egg whites in dough)`] },
+    ingredientsNote: { tr: `Beyaz çikolata notu: Beyaz çikolata kaplaması, sade yağdan gelen süte ek olarak süt katıları içermektedir. Beyaz çikolata genellikle emülsifikatör olarak soya lesitini içerir — soya hassasiyeti olan müşterilerimizin bunu göz önünde bulundurması gerekmektedir.`, en: `Note on white chocolate: The white chocolate coating contains milk solids in addition to the milk from ghee. White chocolate typically contains soya lecithin as an emulsifier — customers with soya sensitivity should take this into account.` },
+    allergensContains: { tr: [`⚠ Glüten (buğday)`, `⚠ Sert kabuklu meyve (fıstık)`, `⚠ Süt (sade yağ + beyaz çikolata)`, `⚠ Soya (beyaz çikolata emülsifikatörü)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee + white chocolate)`, `⚠ Soya (white chocolate emulsifier)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Baklava içinde yapay katkı maddesi yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No artificial additives in baklava`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfakları ceviz, fındık ve diğer sert kabuklu meyvelerin kullanıldığı ürünler de üretmektedir. Mutfaklarımız sertifikalı alerjen-serbest tesis değildir.`, en: `Cross-contamination advisory: Saytad kitchens produce products containing walnuts, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities.` },
     featuresEyebrow: { tr: `Farkı Yaratan`, en: `What Sets It Apart` },
@@ -1778,7 +1776,7 @@ and immediately communicates the care that has gone into the product.` } },
 Soğuk baklava geleneğine beyaz çikolatanın katılması, özgün olanı koruyan —
 baklavanın kendisi Gaziantep tekniğine sadık kalır — ama daha geniş, uluslararası
 bir damak zevkine seslenen çağdaş bir gelişmeyi temsil eder.`, `Saytad'da standart soğuk baklava hazırlığımızla başlıyoruz: Gaziantep fıstığı,
-sade koyun yağı, kağıt inceliğinde yufka ve soğuk şerbet uygulaması. Soğutmanın
+sade yağ, kağıt inceliğinde yufka ve soğuk şerbet uygulaması. Soğutmanın
 ardından parçalar düzgün beyaz çikolatayla kaplanır ve ambalajlanmadan önce
 buzdolabında tamamen sertleşmesi beklenir. Sonuç; üç ayrı deneyim katmanına
 sahip bir üründür: çikolata kabuğunun kıtırdaması, soğuk yufkanın yumuşaklığı
@@ -1818,11 +1816,11 @@ A popular gift choice — corporate and bulk orders welcome.` },
     heroSubItalic: { tr: `Soğutulmuş fıstıklı, kırmızı meyve sosu`, en: `Chilled pistachio, red berry coulis` },
     heroSub: { tr: `El yapımı. Fıstıklı soğuk baklava, canlı kırmızı meyve sosuyla tamamlanmış.
 
-Sade koyun yağı. Taş baskı Gaziantep fıstığı. Taze frambuazın ferahlığı.`, en: `Handcrafted. Pistachio cold baklava finished with a vibrant red berry coulis.
+Sade yağ. Taş baskı Gaziantep fıstığı. Taze frambuazın ferahlığı.`, en: `Handcrafted. Pistachio cold baklava finished with a vibrant red berry coulis.
 
-Pure sheep's ghee. Stone-ground Gaziantep pistachios. The brightness of fresh raspberry.` },
+Pure ghee. Stone-ground Gaziantep pistachios. The brightness of fresh raspberry.` },
     longDesc: { tr: `Kırmızı Meyveli Soğuk Baklava, Fıstıklı Soğuk Baklava'mızla aynı hafif ve
-ipeksi temelden başlar: taş baskı Gaziantep fıstığı, sade koyun yağı, ince yufka
+ipeksi temelden başlar: taş baskı Gaziantep fıstığı, sade yağ, ince yufka
 ve soğuk şerbet uygulaması. Bu ürünü farklı kılan ise son dokunuş: frambuaz
 ağırlıklı, canlı kırmızı meyvelerden hazırlanan ve soğutulmuş baklavanın üzerine
 dökülen taze meyve sosudur. Kırmızı meyvelerin ekşimsi notaları, şerbetin
@@ -1840,20 +1838,20 @@ bright.` },
       { key: { tr: `Köken`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, çağdaş Saytad tarifi`, en: `Made in Istanbul, contemporary Saytad recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş baskı, erken hasat Antep fıstığı, tuzsuz — iç ve üst dolgu`, en: `Stone-ground Gaziantep (Antep) pistachios — filling and topping` } },
       { key: { tr: `Üst Sos`, en: `Topping` }, val: { tr: `Kırmızı meyve sosu (frambuaz) — soğuk hazırlık sonrası taze olarak eklenir`, en: `Red berry coulis (raspberry) — applied fresh after cold preparation` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `Her yufka katmanına sürülen sade koyun yağı (arıtılmış koyun tereyağı)`, en: `Pure sheep's ghee (clarified sheep's butter) brushed between every phyllo layer` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `Her yufka katmanına sürülen sade yağ`, en: `Pure ghee brushed between every phyllo layer` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Buzdolabında en fazla 3 gün · Her zaman soğukta muhafaza edilmelidir`, en: `Up to 3 days refrigerated · Must be kept chilled at all times` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Soğutmalı ambalaj kullanılır`, en: `Same-day within Istanbul · Refrigerated packaging used` } },
       { key: { tr: `Şubeler`, en: `Locations` }, val: { tr: `Saytad Bahçeşehir · Saytad Yeşilköy`, en: `Saytad Bahçeşehir · Saytad Yeşilköy` } },
     ],
     ingredients: [
       { name: { tr: `Yufka (phyllo hamuru)`, en: `Phyllo dough (yufka)` }, detail: { tr: `İnce katman hamur (buğday unu, su, tuz, yumurta akı, az miktarda nişasta)`, en: `Paper-thin sheets (wheat flour, water, salt, egg whites, a small amount of starch)` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, her yufka katmanına sürülür`, en: `100% clarified sheep's butter, brushed between every phyllo layer` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, her yufka katmanına sürülür`, en: `100% ghee, brushed between every phyllo layer` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş baskı, erken hasat Antep fıstığı, tuzsuz — iç ve üst dolgu`, en: `Stone-ground, early-harvest Antep pistachios, unsalted — filling and topping` } },
       { name: { tr: `Şeker şerbeti (soğuk uygulama)`, en: `Sugar syrup (cold application)` }, detail: { tr: `Pancar şekeri, su, limon suyu — hafif doku için soğuk olarak uygulanır`, en: `Beet sugar, water, lemon juice — applied cold for lighter texture` } },
       { name: { tr: `Kırmızı meyve sosu`, en: `Red berry coulis` }, detail: { tr: `Taze frambuaz ve kırmızı meyvelerden hazırlanan sos — soğutulmuş baklavanın üzerine taze olarak eklenir`, en: `Fresh raspberry and red berry reduction — spooned over the chilled baklava as a finishing layer` } },
     ],
     ingredientsNote: { tr: ``, en: `` },
-    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Kabuklu yemiş (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Kabuklu yemiş (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Baklavada yapay katkı maddesi yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No artificial additives in baklava`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfakları ceviz, fındık ve diğer kabuklu yemişler içeren ürünler üretmektedir. Mutfaklarımız alerjen sertifikalı tesisler değildir.`, en: `Cross-contamination advisory: Saytad kitchens produce products containing walnuts, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities.` },
     featuresEyebrow: { tr: `Farkını Yaratan Özellikler`, en: `What Sets It Apart` },
@@ -1894,7 +1892,7 @@ hissettirir. Geleneksel sıcak şerbet yönteminin aksine soğuk hazırlama tekn
 ortaya çok daha hafif ve narin bir baklava çıkarır — bu da taze meyve lezzetinin
 gerçekten fark yaratmasına zemin hazırlar.`, `Saytad'da Kırmızı Meyveli Soğuk Baklava, diğer soğuk baklava ürünlerimizle aynı
 özenli süreçle hazırlanır: taş baskı Gaziantep fıstığı, el açması yufkanın her
-katmanına sürülen sade koyun yağı ve pişirme sonrası hamurun hafifliğini korumak
+katmanına sürülen sade yağ ve pişirme sonrası hamurun hafifliğini korumak
 için soğuk uygulanan şerbet. Kırmızı meyve sosu ayrı olarak hazırlanır — taze
 frambuaz ve mevsim kırmızı meyvelerinin pişirilerek koyulaştırılmasıyla elde edilir
 — ve soğutulmuş baklavanın üzerine son bir kat olarak eklenir.`, `Sonuç, İstanbul'un mutfak geleneği ile daha geniş Avrupalı pastacılık dünyasını
@@ -1906,8 +1904,7 @@ Turkish confectionery, but one that feels entirely natural once you taste it.
 The cold preparation method, which results in a lighter and more delicate baklava
 than the traditional hot-syrup approach, creates a product that genuinely benefits
 from the brightness of fresh berry flavour.`, `At Saytad, the Red Berry Cold Baklava is made using the same careful process as
-our other cold baklava products: stone-ground Gaziantep pistachios, pure sheep's
-ghee brushed between each layer of hand-stretched phyllo, and cold syrup applied
+our other cold baklava products: stone-ground Gaziantep pistachios, pure ghee brushed between each layer of hand-stretched phyllo, and cold syrup applied
 after baking to preserve the lightness of the dough. The red berry coulis is
 prepared separately — a reduction of fresh raspberry and seasonal red berries —
 and applied as a finishing layer over the chilled baklava.`, `The result is a dessert that bridges the culinary traditions of Istanbul and the
@@ -1935,11 +1932,11 @@ A striking gift choice — corporate and bulk orders welcome.` },
     heroSubItalic: { tr: `Soğutulmuş fıstıklı, yaban meyve tepesi`, en: `Chilled pistachio, wild berry topping` },
     heroSub: { tr: `El yapımı. Fıstıklı soğuk baklava, yaban meyveleri ile taçlandırılmış.
 
-Sade koyun yağı. Taş baskı Gaziantep fıstığı. Dağ meyvelerinin derinliği.`, en: `Pistachio cold baklava finished with a wild berry topping.
+Sade yağ. Taş baskı Gaziantep fıstığı. Dağ meyvelerinin derinliği.`, en: `Pistachio cold baklava finished with a wild berry topping.
 
-Pure sheep's ghee. Stone-ground Gaziantep pistachios. The depth of mountain berries.` },
+Pure ghee. Stone-ground Gaziantep pistachios. The depth of mountain berries.` },
     longDesc: { tr: `Dağ Meyveli Soğuk Baklava, klasik Fıstıklı Soğuk Baklava'mızın hafif ve ipeksi
-temelini alır — taş baskı Gaziantep fıstığı, sade koyun yağı, ince yufka ve soğuk
+temelini alır — taş baskı Gaziantep fıstığı, sade yağ, ince yufka ve soğuk
 şerbet uygulaması — ve üzerine bol miktarda yaban meyvesi ekler. Yaban mersini,
 böğürtlen ve orman meyveleri, fıstığın kuru yemiş dolgunluğunu tamamlayan toprak
 tonlu bir derinlik ve hafif tatlılık getirir. Bu, en cömert ve en katmanlı soğuk
@@ -1956,20 +1953,20 @@ Every piece is premium.` },
       { key: { tr: `Köken`, en: `Origin` }, val: { tr: `İstanbul'da üretilir, çağdaş Saytad tarifi`, en: `Made in Istanbul, contemporary Saytad recipe` } },
       { key: { tr: `Fıstık`, en: `Pistachio` }, val: { tr: `Taş baskı, erken hasat Antep fıstığı, tuzsuz — iç ve üst dolgu`, en: `Stone-ground Gaziantep (Antep) pistachios — filling and topping` } },
       { key: { tr: `Üst Malzeme`, en: `Topping` }, val: { tr: `Yaban meyveleri (yaban mersini, böğürtlen, orman meyveleri) — soğuk hazırlık sonrası taze olarak eklenir`, en: `Wild berry selection (blueberry, blackberry, forest fruits) — applied fresh after cold preparation` } },
-      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `Her yufka katmanına sürülen sade koyun yağı (arıtılmış koyun tereyağı)`, en: `Pure sheep's ghee (clarified sheep's butter) brushed between every phyllo layer` } },
+      { key: { tr: `Yağ kaynağı`, en: `Fat source` }, val: { tr: `Her yufka katmanına sürülen sade yağ`, en: `Pure ghee brushed between every phyllo layer` } },
       { key: { tr: `Raf ömrü`, en: `Shelf life` }, val: { tr: `Buzdolabında en fazla 3 gün · Her zaman soğukta muhafaza edilmelidir`, en: `Up to 3 days refrigerated · Must be kept chilled at all times` } },
       { key: { tr: `Teslimat`, en: `Delivery` }, val: { tr: `İstanbul içi aynı gün · Soğutmalı ambalaj kullanılır`, en: `Same-day within Istanbul · Refrigerated packaging used` } },
       { key: { tr: `Şubeler`, en: `Locations` }, val: { tr: `Saytad Bahçeşehir · Saytad Yeşilköy`, en: `Saytad Bahçeşehir · Saytad Yeşilköy` } },
     ],
     ingredients: [
       { name: { tr: `Yufka (phyllo hamuru)`, en: `Phyllo dough (yufka)` }, detail: { tr: `İnce katman hamur (buğday unu, su, tuz, yumurta akı, az miktarda nişasta)`, en: `Paper-thin sheets (wheat flour, water, salt, egg whites, a small amount of starch)` } },
-      { name: { tr: `Sade koyun yağı`, en: `Pure sheep's ghee` }, detail: { tr: `%100 arıtılmış koyun tereyağı, her yufka katmanına sürülür`, en: `100% clarified sheep's butter, brushed between every phyllo layer` } },
+      { name: { tr: `Sade yağ`, en: `Pure ghee` }, detail: { tr: `%100 sade yağ, her yufka katmanına sürülür`, en: `100% ghee, brushed between every phyllo layer` } },
       { name: { tr: `Gaziantep fıstığı`, en: `Gaziantep pistachios` }, detail: { tr: `Taş baskı, erken hasat Antep fıstığı, tuzsuz — iç ve üst dolgu`, en: `Stone-ground, early-harvest Antep pistachios, unsalted — filling and topping` } },
       { name: { tr: `Şeker şerbeti (soğuk uygulama)`, en: `Sugar syrup (cold application)` }, detail: { tr: `Pancar şekeri, su, limon suyu — hafif doku için soğuk olarak uygulanır`, en: `Beet sugar, water, lemon juice — applied cold for lighter texture` } },
       { name: { tr: `Yaban meyve tepesi`, en: `Wild berry topping` }, detail: { tr: `Yaban mersini, böğürtlen ve orman meyveleri — soğutulmuş baklavanın üzerine taze olarak eklenir`, en: `Selection of wild berries (blueberry, blackberry, forest fruits) — applied fresh after cold preparation` } },
     ],
     ingredientsNote: { tr: ``, en: `` },
-    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Kabuklu yemiş (fıstık)`, `⚠ Süt (sade koyun yağı)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (sheep's butter)`, `⚠ Egg (egg whites in dough)`] },
+    allergensContains: { tr: [`⚠ Gluten (buğday)`, `⚠ Kabuklu yemiş (fıstık)`, `⚠ Süt (sade yağ)`, `⚠ Yumurta (hamurda yumurta akı)`], en: [`⚠ Gluten (wheat)`, `⚠ Tree nuts (pistachio)`, `⚠ Milk (ghee)`, `⚠ Egg (egg whites in dough)`] },
     allergensFree: { tr: [`✓ Yer fıstığı yok`, `✓ Susam yok`, `✓ Soya yok`, `✓ Baklavada yapay katkı maddesi yok`], en: [`✓ No peanuts`, `✓ No sesame`, `✓ No soya`, `✓ No artificial additives in baklava`] },
     allergensCrossNote: { tr: `Çapraz bulaşma uyarısı: Saytad mutfakları ceviz, fındık ve diğer kabuklu yemişler içeren ürünler üretmektedir. Mutfaklarımız alerjen sertifikalı tesisler değildir.`, en: `Cross-contamination advisory: Saytad kitchens produce products containing walnuts, hazelnuts and other tree nuts. Our kitchens are not certified allergen-free facilities.` },
     featuresEyebrow: { tr: `Farkını Yaratan Özellikler`, en: `What Sets It Apart` },
@@ -2011,7 +2008,7 @@ soğuk uygula ve yufkanın hafifliğini sıcak şerbetin asla sağlayamayacağı
 şekilde koru. Bu temelden hareketle yaban meyveli varyasyon doğal bir uzantı
 olarak ortaya çıktı — ormanın aromalarını Türk gastronomisinın en zarif kuru
 yemişiyle buluşturmanın bir yolu olarak.`, `Baklavanın kendisi, tüm soğuk baklava ürünlerimizle aynı özenli süreçle
-hazırlanır: el açması yufkanın her katmanına sade koyun yağı sürülerek içine
+hazırlanır: el açması yufkanın her katmanına sade yağ sürülerek içine
 taş baskı Gaziantep fıstığı yerleştirilir. Pişirme sonrasında katmanların ayrı
 ve hafif kalmasını sağlamak için sıcak yerine soğuk şerbet kullanılır. Yaban
 meyve tepesi her gün taze hazırlanır ve servis veya paketleme öncesinde soğutulmuş
@@ -2026,7 +2023,7 @@ cannot. From that foundation, the wild berry variation emerged as a natural
 extension — a way to bring the flavours of the forest into conversation with the
 most refined nut in Turkish gastronomy.`, `The baklava itself is prepared in the same way as all of our cold baklava products:
 stone-ground Gaziantep pistachios layered within hand-stretched phyllo, with pure
-sheep's ghee applied between every sheet. After baking, cold syrup is used — rather
+ghee applied between every sheet. After baking, cold syrup is used — rather
 than hot — to allow the layers to remain distinct and light. The wild berry topping
 is prepared fresh each day and applied generously over the chilled pieces before
 serving or packaging.`, `The result is a product that combines the ancient craft of Turkish baklava-making
@@ -2136,7 +2133,7 @@ modern bir icat değil; daha kadim, daha az rafine hazırlık yöntemlerine bir
 dönüştür.`, `Ceviz dolgusu, tıpkı geleneksel cevizli baklavamızda olduğu gibi her sabah taze
 çekilir. Katlama aynı. Pişirme aynı. Elinize ulaşan ürün, pratik her açıdan
 eksiksiz bir baklava deneyimidir — hayvansal ürün içermeyen bir beslenme
-alışkanlığına sahip olanlara, daha az bir versiyonunu kabullenmeksizin sunulur.`], en: [`Traditional Turkish baklava relies on two animal-derived ingredients: sheep's ghee,
+alışkanlığına sahip olanlara, daha az bir versiyonunu kabullenmeksizin sunulur.`], en: [`Traditional Turkish baklava relies on two animal-derived ingredients: ghee,
 which provides richness and the characteristic flakiness of the phyllo, and sugar
 syrup, which provides sweetness and moisture. For Saytad's Vegan Walnut Baklava,
 both are replaced — but not substituted arbitrarily. Each alternative was chosen
@@ -2182,7 +2179,7 @@ tatmin edici çıtırlığa ulaşırken tamamen bitkisel kalır. Taş baskı Gaz
 fıstığı hem iç hem de üst dolgu için kullanılır.`, en: `Burma Kadayıf takes its name from the twisting technique used to form it: shredded
 wheat pastry is rolled tightly around a concentrated pistachio core, creating
 cylindrical pieces with a crispy exterior and a dense, nutty centre. In our vegan
-version, the sheep's ghee is replaced with vegetable oil — allowing the kadayıf
+version, the ghee is replaced with vegetable oil — allowing the kadayıf
 to achieve the same golden colour and satisfying crunch while remaining completely
 plant-based. Stone-ground Gaziantep pistachios are used throughout, ensuring the
 same quality of filling and topping as in our conventional Burma Kadayıf.
@@ -2227,7 +2224,7 @@ exterior and nutty interior.` } },
 geleneksel versiyondan ayırt edilemez bir çıtır ve altın dış yüzey oluşturur.
 Bitkisel yağ, hayvansal yağın sağladığı her şeyi karşılar — hiçbir şey
 eksilmez.`, en: `The challenge of a vegan kadayıf is achieving the golden colour and satisfying
-crunch that sheep's ghee provides. Cold-pressed vegetable oil meets this challenge:
+crunch that ghee provides. Cold-pressed vegetable oil meets this challenge:
 applied evenly to the kadayıf strands before baking, it produces a crispy,
 golden exterior that is visually and texturally indistinguishable from the
 conventional version. The plant-based fat achieves everything the animal fat

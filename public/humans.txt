@@ -12,5 +12,5 @@ Viewport: mobile-first responsive design
 
 /* THANKS */
 Craft tradition passed through generations since Gaziantep.
-Made with sheep's ghee, stone-ground Gaziantep pistachios
+Made with ghee, stone-ground Gaziantep pistachios
 and a great deal of love.

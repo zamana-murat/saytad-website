@@ -21,8 +21,8 @@ export const PRODUCTS: Product[] = [
   {
     slugTR: 'fistikli-baklava', slugEN: 'pistachio-baklava', category: 'baklava',
     nameTR: 'Fıstıklı Baklava', nameEN: 'Pistachio Baklava',
-    descTR: 'İnce el açması katlar, Gaziantep fıstığı, sade koyun yağı ve şerbetle',
-    descEN: "Thin hand-rolled layers filled with Gaziantep pistachios, made with sheep's ghee and syrup",
+    descTR: 'İnce el açması katlar, Gaziantep fıstığı, sade yağ ve şerbetle',
+    descEN: "Thin hand-rolled layers filled with Gaziantep pistachios, made with ghee and syrup",
     priceTR: '₺1.800/kg', priceEN: '₺1,800/kg',
     image: '/images/FistikliBaklavaMainpage.webp', imagePos: 'center 55%',
   },
